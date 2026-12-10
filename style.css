@@ -1,3 +1,5 @@
+
+
 @font-face {
     font-family: 'dafora';
     src: url('Fonte/dafora/Dafora.otf') format('ttf');
@@ -45,6 +47,15 @@ body
             padding: 2%;
             margin: 5% 10%;
         }
+
+        .photo{
+    width: 100%;
+    height: auto;
+    }   
+.photo1{
+    width: 50%;
+    height: 50%;
+    }
         section 
         {
             

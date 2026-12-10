@@ -1,32 +1,37 @@
 <!doctype html>
 <html lang="fr">
+
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>projet-fg</title>
   </head>
-  <header>
-    <nav class="menu">
-      <ul>
-        <li>Menu</li>
-        <li>Glossaire</li>
-        <li>Frame Data</li>
-        <li>Evenement</li>
-        <li>Guide débutant</li>
-        <li>A propos</li>
-      </ul>
-    </nav>
-  </header>
+
   <body>
+
+    <header>
+      <h1>FGWiki</h1>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Menu</a></li>
+          <li><a href="glossaire.html">Glossaire</a></li>
+          <li>Frame Data</li>
+          <li>Evenement</li>
+          <li>Guide débutant</li>
+          <li>A propos</li>
+        </ul>
+      </nav>
+    </header>
+
     <main>
-      <h1>Glossaire</h1>
-        <nav>
-          <a href="#A">A</a>&nbsp;<a href="#B">B</a>&nbsp;<a href="#C">C</a>&nbsp;<a href="#D">D</a>&nbsp;<a href="#E">E</a>&nbsp;<a href="#F">F</a>&nbsp;<a href="#G">G</a>&nbsp;<a href="#H">H</a>&nbsp;<a href="#I">I</a>&nbsp;<a href="#J">J</a>&nbsp;<a href="#K">K</a>&nbsp;<a href="#L">L</a>&nbsp;<a href="#M">M</a>&nbsp;<a href="#N">N</a>&nbsp;<a href="#O">O</a>&nbsp;<a href="#P">P</a>&nbsp;<a href="#R">R</a>&nbsp;<a href="#S">S</a>&nbsp;<a href="#T">T</a>&nbsp;<a href="#U">U</a>&nbsp;<a href="#V">V</a>&nbsp;<a href="#W">W</a>&nbsp;<a href="#X">X</a>&nbsp;<a href="#Y">Y</a>&nbsp;<a href="#Z">Z</a>        
+
+      <h2>Glossaire</h2>
+        <nav class="Nav-Glossaire">
+          <a href="#A">A</a>&nbsp;<a href="#B">B</a>&nbsp;<a href="#C">C</a>&nbsp;<a href="#D">D</a>&nbsp;<a href="#E">E</a>&nbsp;<a href="#F">F</a>&nbsp;<a href="#G">G</a>&nbsp;<a href="#H">H</a>&nbsp;<a href="#I">I</a>&nbsp;<a href="#J">J</a>&nbsp;<a href="#K">K</a>&nbsp;<a href="#L">L</a>&nbsp;<a href="#M">M</a>&nbsp;<a href="#N">N</a>&nbsp;<a href="#O">O</a>&nbsp;<a href="#P">P</a>&nbsp;<a href="#R">R</a>&nbsp;<a href="#S">S</a>&nbsp;<a href="#T">T</a>&nbsp;<a href="#U">U</a>&nbsp;<a href="#W">W</a>&nbsp;<a href="#Z">Z</a>        
         </nav>
         <section>
-<<<<<<< HEAD
-=======
+
           <dl id="A">
             <dt>Abare</dt>
             <dd>Lancer ses attaques alors qu'on est théoriquement en désavantage (après un -2, en sortie de stun, au réveil), en pariant que l'adversaire laisse un trou dans sa pression. Si ça touche, surtout en Counter Hit, on peut renverser la situation avec un gros combo. Si l'adversaire anticipe, on se fait punir. On utilise donc son coup le plus rapide, par intermittence et en connaissant les habitudes de l'adversaire, sinon on devient prévisible. Bloquer, reversal ou esquiver restent les alternatives plus sûres.</dd>
@@ -41,6 +46,7 @@
             <dt>Armor</dt>
             <dd>coup capable d'encaisser un ou plusieurs impacts sans être interrompu, ce qui permet de traverser une attaque adverse et de toucher quand même. Il est souvent lié à une ressource (jauge) ou à un mode spécifique (Armor Mode), et reste généralement vulnérable aux coups multiples ou aux projections.</dd><!--Ancrer les mots importants-->          
           </dl>
+
           <dl id="B">
             <dt>Backdash</dt>
             <dd>petit déplacement rapide vers l'arrière, souvent invincible durant quelques frames au début de l'action. Il sert à sortir de la pression adverse ou à faire whiffer (rater) un coup pour le punir ensuite. Attention : une fois les frames d'invincibilité terminées, on reste vulnérable pendant la récupération, donc l'abuser le rend facile à lire.</dd>
@@ -53,6 +59,7 @@
             <dt>Buffer</dt>
             <dd>technique qui consiste à entrer à l'avance la commande d'un spécial ou d'un super pendant l'animation d'un coup (un poke, par exemple), de sorte qu'il sorte immédiatement si le coup touche ou est bloqué. Cela permet d'enchaîner sans délai et de rendre les combos plus réguliers. Si le coup whiffe, on peut même annuler l'entrée selon les jeux, d'où l'importance de bien connaître la fenêtre de buffer de chacun.</dd>          
           </dl>
+
           <dl id="C">
             <dt>Cancel</dt>
             <dd>Interrompre l'animation d'un coup pour enchaîner directement sur un autre mouvement (spécial, super, dash, etc.). Cela permet de supprimer une partie de la récupération et de relier des coups qui ne s'enchaîneraient pas autrement. C'est le socle du système de combos dans de nombreux jeux, mais les règles (quels coups sont cancelables, sur touche ou sur garde, avec ou sans jauge) varient beaucoup d'un jeu à l'autre.</dd> 
@@ -71,6 +78,7 @@
             <dt></dt>
             <dd>Position accroupie du personnage,obtenue en maintenant le bas.Réduit souvent la hurtbox,ce qui permet d'esquiver certains projectiles ou coups hauts.On bloque aussi en position accroupie contre les attaques basses et moyennes, mais on reste vulnérable aux coups qui touchent en hauteur (overhead)</dd>
           </dl>
+
           <dl id="D">
             <dt>Damage scaling</dt>
             <dd>Réduction progressive des dégâts au fil d'un même combo, chaque coup supplémentaire infligeant un pourcentage moindre du total.Les règles varient selon les jeux : le scaling peut dépendre du nombre de coups, du type de coup utilisé (certains spéciaux ou starters en subissent plus ou moins) ou de l'état du combo.</dd>
@@ -79,10 +87,12 @@
             <dt>DP (Dragon Punch)</dt>
             <dd>Abréviation tirée du Shoryuken de Street Fighter (commande 623 + poing), devenue par extension le nom de tout coup vertical invincible servant d'anti-air ou de reversal. Il est idéal pour sortir de la pression ou punir un saut, mais très risqué s'il est raté : s'il est bloqué ou whiffe, la longue récupération permet à l'adversaire de le punir lourdement. Mieux vaut donc ne pas l'utiliser en boucle, sous peine de se faire baiter.</dd>
           </dl>
+
           <dl id="E">
             <dt>Execution (Exé)</dt>
             <dd>Aptitude à sortir des inputs exigeants et des combos difficiles sans les rater en vrai match, avec la pression et le stress que cela implique, et pas seulement en mode entraînement. Elle se forge à force de répétitions, jusqu'à ce que les manipulations deviennent un réflexe. Mais une bonne exé ne remplace pas la compréhension du jeu : mieux vaut souvent un combo simple et fiable qu'un enchaînement impressionnant que l'on réussit une fois sur deux.</dd>
           </dl>
+
           <dl id="F">
             <dt>Footsies</dt>
             <dd>Phase de neutral jouée à moyenne distance, où chaque joueur teste l'autre avec des pokes, des déplacements et des feintes pour décrocher une ouverture propre. Tout l'enjeu est de maîtriser l'espace : on place ses coups pile à la limite de leur portée, ou on pousse l'adversaire à whiffer pour le punir aussitôt. Ici, la connaissance de la range et de la vitesse de ses outils, ainsi que la patience et la lecture est primordial.</dd>
@@ -93,6 +103,7 @@
             <dt>Frame trap</dt>
             <dd>Enchaînement qui laisse un tout petit trou entre deux coups pour inciter l'adversaire à appuyer, afin de le toucher en Counter Hit. Pour le contrer, mieux vaut bloquer que d'abarer à chaque trou apparent.</dd>
           </dl>
+
           <dl id="G">
             <dt>Grappler</dt>
             <dd>Archétype de personnage centré sur les chopes, en particulier les command grabs. Souvent lent et massif, il compense par des dégâts très élevés dès qu'il arrive au corps à corps. Son défi est d'approcher sans se faire toucher, et une fois collé à l'adversaire, il le force à deviner entre bloquer, sauter ou abarer.</dd>
@@ -103,6 +114,7 @@
             <dt></dt>
             <dd></dd>
           </dl>
+
           <dl id="H">
             <dt>Hard knockdown</dt>
             <dd>Renversement qui empêche l'adversaire de se relever rapidement ou de choisir sa façon de se relever (pas de quick rise ni de roulade). Il reste au sol un temps fixe, ce qui permet à l'attaquant de préparer un setup d'okizeme très favorable.</dd>
@@ -113,6 +125,7 @@
             <dt>Hurtbox</dt>
             <dd>Zone invisible du personnage où il peut être touché. Certains coups la réduisent (ils passent sous une attaque), d'autres l'étendent (ils exposent un bras ou une jambe au contre).</dd>
           </dl>
+
           <dl id="I">
             <dt>Input</dt>
             <dd>Commande entrée sur la manette ou le stick pour sortir un coup (quart de cercle, 623, 360, etc.). Certains jeux proposent des « shortcuts » plus permissifs.</dd>
@@ -121,16 +134,19 @@
             <dt>I-frames</dt>
             <dd>Frames pendant lesquelles le personnage est invincible. Cruciales sur les reversals et certains mouvements défensifs, elles permettent de traverser une attaque adverse.</dd>
           </dl>
+
           <dl id="J">
             <dt>Just guard</dt>
             <dd>Parade active qui demande de bloquer à la frame près, au moment exact de l'impact. Réussie, elle neutralise le coup et donne souvent un avantage ou une punition garantie ; ratée, on encaisse le coup.</dd>
             <dt>Juggle</dt>
             <dd>Enchaînement de coups portés à un adversaire qui est déjà projeté en l'air, par exemple après un launcher ou une chope. Les limites imposées (nombre de touches, dégâts, hauteur) changent fortement d'un jeu à l'autre.</dd>
           </dl>
+
           <dl id="K">
             <dt>Kara cancel</dt>
             <dd>Annuler un coup normal dès ses premières frames pour récupérer son petit déplacement vers l'avant, juste avant de lancer une autre action. Cela permet par exemple d'étendre la portée d'une chope ou d'un spécial.</dd>
           </dl>
+
           <dl id="L">
             <dt>Launcher</dt>
             <dd>Coup qui envoie l'adversaire dans les airs pour pouvoir enchaîner avec un juggle.</dd>
@@ -141,6 +157,7 @@
             <dt>Low</dt>
             <dd>Coup qui doit être bloqué en position accroupie (garde basse). Avec l'overhead, il forme la base du mix-up high/low : le défenseur doit deviner s'il faut bloquer en haut ou en bas.</dd>
           </dl>
+
           <dl id="M">
             <dt>Mash</dt>
             <dd>Enchaîner les appuis sur les boutons à toute vitesse, sans se soucier du bon moment.Ça peut piéger un adversaire distrait, mais à haut niveau, c'est lourdement puni.</dd>
@@ -153,10 +170,12 @@
             <dt>Mix-up</dt>
             <dd>Phase d'attaque où plusieurs options valables (high/low, chope ou coup, cross-up ou non) se présentent à l'attaquant, ce qui force le défenseur à faire un choix à l'aveugle. Quand il est bien construit, on ne peut pas tout bloquer à coup sûr, et chaque mauvaise devinette coûte cher.</dd>
           </dl>
+
           <dl id="N">
             <dt>Neutral</dt>
             <dd>Moment du match où personne n'a pris le dessus. Les joueurs se jaugent à coups de déplacements, de pokes et de feintes, en se disputant l'espace, jusqu'à ce que l'un d'eux décroche une ouverture et prenne l'initiative.</dd>
           </dl>
+
           <dl id="O">
             <dt>Okizeme</dt>
             <dd>Jeu offensif après un knockdown, où l'attaquant prépare un setup pour couvrir les options de relevée de l'adversaire et maintenir la pression.</dd>
@@ -165,6 +184,7 @@
             <dt>Overhead</dt>
             <dd>Attaque qui doit se bloquer en garde haute, et qui passe donc à travers un adversaire accroupi. Associé au low, il forme le mix-up high/low : le défenseur doit choisir entre garder en haut ou en bas, et se trompe à ses dépens.</dd>
           </dl>
+
           <dl id="P">
             <dt>Perfect guard</dt>
             <dd>Garde déclenchée à la frame près au moment de l'impact. Elle annule tout ou partie du chip damage et donne parfois un avantage ou de la jauge.</dd>
@@ -173,6 +193,7 @@
             <dt>Pressure/Pression</dt>
             <dd>Suite d'attaques, plus ou moins sûres, qui garde l'adversaire coincé en garde et l'empêche de reprendre l'initiative. Le but est de le pousser à la faute (abare, reversal, saut) pour le punir ou de lui imposer un mix-up.</dd>          
           </dl>
+
           <dl id="R">
             <dt>Recover (frames)</dt>
             <dd>Frames qui terminent un coup, durant lesquelles le personnage est figé et ne peut rien lancer d'autre. Plus elles sont nombreuses, plus l'adversaire a de temps pour punir si le coup est bloqué ou rate sa cible.</dd>
@@ -183,6 +204,7 @@
             <dt>Rollback netcode</dt>
             <dd>Netcode en ligne qui devine les inputs adverses et rectifie l'action si la prédiction se révèle fausse. Résultat : un jeu très fluide, proche du hors ligne.</dd>
           </dl>
+
           <dl id="S">
             <dt>Shoto</dt>
             <dd>Archétype à la Ryu/Ken, doté d'une fireball, d'un DP en anti-air et d'un coup d'avancée, pour un jeu complet axé sur le zoning à moyenne distance.</dd>
@@ -191,6 +213,7 @@
             <dt>Stun/Dizzy</dt>
             <dd>Etat d'étourdissement total qui paralyse le personnage pendant un court instant, sans qu'il puisse bouger ni se défendre. L'adversaire en profite en général pour lui placer un combo gratuit.</dd>
           </dl>
+
             <dt>Safe/Unsafe</dt>
             <dd>Un coup est safe quand le coup touche et qu'on a le temps d'esquiver. Au contraire un coup est unsafe qaund on peut se faire punir.</dd>
             <dt>Setup</dt>

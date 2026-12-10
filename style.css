@@ -1,0 +1,59 @@
+@font-face {
+    font-family: 'dafora';
+    src: url('Fonte/dafora/Dafora.otf') format('ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body 
+{
+    background-color: rgb(32, 0, 0);
+    color: aliceblue;
+    h1 
+    {
+        text-align: center;
+        font-weight: 800;
+        font-size: 3.5rem;
+        font-family: dafora;
+        color: rgb(160, 4, 4);
+        
+        
+
+    }
+    header 
+    {
+        
+        
+            
+        
+        
+    }
+
+    main 
+    {
+        h2 
+        {
+            text-align: left;
+            font-weight: 800;
+            font-size: 1.5rem;
+        }
+        nav 
+        {
+            display: flex;
+            background-color: black;
+            word-spacing: 250%;
+            padding: 2%;
+            margin: 5% 10%;
+        }
+        section 
+        {
+            
+            
+
+        }
+    }
+    footer 
+    {
+
+    }
+}

@@ -1,8 +1,47 @@
+/*=============Nav bar=============*/
+.menu {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;      
+  width: 100%;
+}
+
+.menu .logo {
+  margin: 0;
+}
+
+.menu .objets {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*=============Main architecture=============*/
+body{
+    background-color: rgb(34, 32, 32);
+}
+
+
+
+/*=============Glossaire=============*/
+.alphabet{
+    display: flex;
+}
+
+/*=============A propos photos=============*/
 .photo{
     width: 100%;
     height: auto;
 }
-.photo1{
+
+ #PhotoQuentin{
+    width: 35%;
+    height: auto;
+ }
+
+#PhotoTylian{
     width: 50%;
-    height: 50%;
+    height: auto;
 }

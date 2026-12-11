@@ -38,6 +38,9 @@ body{
   padding: 0px;
   border-radius: 7px;
   margin: 3px;
+  border:inset;
+  border-color: #f9f9f91c;
+  box-shadow: 7px 7px #f0e6e62b;
 }
 
 .element1{

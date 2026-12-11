@@ -70,3 +70,82 @@ body{
     width: 50%;
     height: auto;
 }
+
+
+/*=============A propos Formulaire=============*/
+form p {
+  margin: 0 0 1rem;
+}
+
+.Formulaire 
+{
+    color: white;
+}
+
+/* Groupes de champs : un cadre discret, le nom du groupe en couleur d'accent */
+fieldset {
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 1.25rem 0.25rem;
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  background-color: var(white);
+  font: inherit;
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+}
+
+/* Le champ dans lequel on écrit prend la couleur d'accent */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(white);
+}
+
+/* La case à cocher garde sa taille et son label reste à côté d'elle.
+   [type="checkbox"] : sélecteur d'attribut, il cible les cases à cocher.
+   « + » : le label placé juste après une case à cocher. */
+input[type="checkbox"] {
+  width: auto;
+}
+
+input[type="checkbox"] + label {
+  display: inline;
+  font-weight: normal;
+}
+
+button {
+  padding: 0.7rem 1.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: yellowgreen;
+  background-color: var(yellow);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Bleu nuit, puis violet vif au survol */
+button:hover {
+  background-color: var(--violet);
+}
+
+

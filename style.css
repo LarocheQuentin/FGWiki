@@ -1,18 +1,39 @@
 /*=============Nav bar=============*/
 .menu {
-  display: flex;
-  justify-content: space-between; 
-  align-items: center;      
-  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.menu .menu_index {
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+  font-size: small;
 }
 
 .menu .logo {
-  margin: 0px;
+  margin: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-style: normal;
+  font-size: larger;
+  justify-content: start;
+  border-left: 4px solid red;
+  padding-left: 0.75rem;
 }
 
+<<<<<<< HEAD
 .objets 
 {
   display: flex;
+=======
+.menu .objets {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+>>>>>>> origin/Quentin
 }
 .trois_traits
 {
@@ -85,42 +106,79 @@
   
 
 
-/*=============Main architecture=============*/
-body{
-    color:white;
-    background-color: black;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+.menu .bouton {
+  justify-self: end;
+  padding: 0.5rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  text-decoration: none;
 }
 
 
+/*=============Main architecture=============*/
+body {
+  background-color: rgb(34, 32, 32);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+
+/*=============Index=============*/
+main {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 64px;
+  align-items: center;
+  padding: 0 97px;
+  min-height: 70vh;
+}
+
+main article {
+  border: 1px solid #3a1f24;
+  background: #1a1214;
+  padding: 24px;
+}
+
 
 /*=============Glossaire=============*/
-.alphabet{
-    display: flex;
-    justify-content: space-between;
+.main-glossaire {
+  display: block;          /* annule la grille de l'index */
+  min-height: 0;
+  padding: 0 97px;
+}
+
+.alphabet {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1.5rem 0 2.5rem;
 }
 
 .boite-alphabet {
   padding: 10px;
-  --gap: 10px;
   display: none;
-  gap: var(--gap);
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(max(250px, calc((100% - 2 * var(--gap)) / 3)), 1fr)
-    );
-  align-items: start;
-  }
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+}
 
 .boite-alphabet:target {
-  display: grid;
+  display: flex;
 }
 
 .glossaire:not(:has(:target)) #A {
-  display: grid;
+  display: flex;
 }
 
 .boite-definition {
+  width: 285px;
+  box-sizing: border-box;
   background-color: rgba(48, 31, 33, 0.5);
   border: inset;
   border-radius: 0.5rem;
@@ -141,104 +199,20 @@ body{
   margin: 0;
   justify-content: center;
 }
+
+
 /*=============A propos photos=============*/
-.photo{
-    width: 100%;
-    height: auto;
-}
-
- #PhotoQuentin{
-    width: 35%;
-    height: auto;
- }
-
-#PhotoTylian{
-    width: 50%;
-    height: auto;
-}
-
-
-/*=============A propos Formulaire=============*/
-form p {
-  margin: 0 0 1rem;
-}
-
-.Formulaire 
-{
-    color: white;
-}
-
-/* Groupes de champs : un cadre discret, le nom du groupe en couleur d'accent */
-fieldset {
-  margin: 0 0 1.5rem;
-  padding: 1.25rem 1.25rem 0.25rem;
-  border: 1px solid var(--bordure);
-  border-radius: 6px;
-}
-
-legend {
-  padding: 0 0.5rem;
-  color: var(--accent);
-  font-weight: 600;
-}
-
-label {
-  display: block;
-  margin-bottom: 0.25rem;
-  font-weight: 600;
-}
-
-input,
-select,
-textarea {
+.photo {
   width: 100%;
-  padding: 0.6rem;
-  background-color: var(white);
-  font: inherit;
-  border: 1px solid var(--bordure);
-  border-radius: 4px;
+  height: auto;
 }
 
-/* Le champ dans lequel on écrit prend la couleur d'accent */
-input:focus,
-select:focus,
-textarea:focus {
-  border-color: var(white);
+#PhotoQuentin {
+  width: 35%;
+  height: auto;
 }
 
-/* La case à cocher garde sa taille et son label reste à côté d'elle.
-   [type="checkbox"] : sélecteur d'attribut, il cible les cases à cocher.
-   « + » : le label placé juste après une case à cocher. */
-input[type="checkbox"] {
-  width: auto;
+#PhotoTylian {
+  width: 50%;
+  height: auto;
 }
-
- form input[type="checkbox"] + label {
-  display: inline;
-  font-weight: normal;
-}
-
-button {
-  padding: 0.7rem 1.5rem;
-  font: inherit;
-  font-weight: 600;
-  color: yellowgreen;
-  background-color: var(yellow);
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-/* Bleu nuit, puis violet vif au survol */
-button:hover {
-  background-color: var(--violet);
-}
-
-.Tableau 
-{
-    color: white;
-}
-
-
-
-

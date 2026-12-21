@@ -18,11 +18,9 @@
 {
   display: none
 }
-
-
-.menu1
+#menu-deroulant 
 {
-  display: flex;
+  display: none;
 }
 .sous_menu
 {
@@ -31,10 +29,13 @@
   gap: 20px;
   align-items: center;
 }
-#menu-deroulant 
+
+.menu1
 {
-  display: none;
+  display: flex;
 }
+
+
 @media screen and (max-width:768px) /* Permet d'agir sur un petit écran*/
 {
   .trois_traits /* class qui agit sur le sous menu */
@@ -212,7 +213,7 @@ input[type="checkbox"] {
   width: auto;
 }
 
-input[type="checkbox"] + label {
+ form input[type="checkbox"] + label {
   display: inline;
   font-weight: normal;
 }

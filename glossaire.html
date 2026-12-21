@@ -11,7 +11,7 @@
   <body>
     <header>
       <nav class="menu">
-        <p class="logo"><a href="index.html">FG Wiki</a></p>
+        <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
         <ul class="objets">
           <li><a href="index.html">Menu</a></li>
           <li><a href="glossaire.html">Glossaire</a></li>
@@ -21,13 +21,14 @@
           <li><a href="a-propos.html">A propos</a></li>
           <li><a href="mention-legale.html">Mentions légales</a></li>
         </ul>
+        <a href="#" class="bouton">Rechercher</a>
       </nav>
     </header>
   
-    <main>
+    <main class="main-glossaire">
       <h1>Glossaire</h1>
         <nav class="alphabet">
-          <a href="#A">A</a>&nbsp;<a href="#B">B</a>&nbsp;<a href="#C">C</a>&nbsp;<a href="#D">D</a>&nbsp;<a href="#E">E</a>&nbsp;<a href="#F">F</a>&nbsp;<a href="#G">G</a>&nbsp;<a href="#H">H</a>&nbsp;<a href="#I">I</a>&nbsp;<a href="#J">J</a>&nbsp;<a href="#K">K</a>&nbsp;<a href="#L">L</a>&nbsp;<a href="#M">M</a>&nbsp;<a href="#N">N</a>&nbsp;<a href="#O">O</a>&nbsp;<a href="#P">P</a>&nbsp;<a href="#R">R</a>&nbsp;<a href="#S">S</a>&nbsp;<a href="#T">T</a>&nbsp;<a href="#U">U</a>&nbsp;<a href="#W">W</a>&nbsp;<a href="#Z">Z</a>        
+          <a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#F">F</a><a href="#G">G</a><a href="#H">H</a><a href="#I">I</a><a href="#J">J</a><a href="#K">K</a><a href="#L">L</a><a href="#M">M</a><a href="#N">N</a><a href="#O">O</a><a href="#P">P</a><a href="#R">R</a><a href="#S">S</a><a href="#T">T</a><a href="#U">U</a><a href="#W">W</a><a href="#Z">Z</a>
         </nav>
         <section class="glossaire">
           <dl class="boite-alphabet" id="A">
@@ -110,7 +111,7 @@
               <dd class ="element2">Attaque, généralement lancée en sautant par-dessus l'adversaire, qui touche au moment où l'on change de côté, de sorte qu'il faut bloquer dans la direction inverse de celle attendue. Le défenseur doit lire à la dernière seconde de quel côté arrive le coup, ce qui crée un vrai mix-up. Très utilisé en okizeme (pression sur un adversaire au sol), il se contre par un anti-air bien placé, un reversal, ou en apprenant à repérer l'ombre et la hauteur du saut pour anticiper le bon côté de garde.</dd>
             </div>
             <div class="boite-definition">
-              <dt class="element1"></dt>
+              <dt class="element1">Crouch</dt>
               <dd class ="element2">Position accroupie du personnage,obtenue en maintenant le bas.Réduit souvent la hurtbox,ce qui permet d'esquiver certains projectiles ou coups hauts.On bloque aussi en position accroupie contre les attaques basses et moyennes, mais on reste vulnérable aux coups qui touchent en hauteur (overhead)</dd>
             </div>
           </dl>
@@ -264,11 +265,11 @@
               <dd class ="element2">Phase d'attaque où plusieurs options valables (high/low, chope ou coup, cross-up ou non) se présentent à l'attaquant, ce qui force le défenseur à faire un choix à l'aveugle. Quand il est bien construit, on ne peut pas tout bloquer à coup sûr, et chaque mauvaise devinette coûte cher.</dd>
             </div>
           </dl>
-
+          
           <dl class="boite-alphabet" id="N">
             <div class="boite-definition">
-              <dt class="element1" class="element1">Neutral</dt>
-              <dd class ="element2" class="element2">Moment du match où personne n'a pris le dessus. Les joueurs se jaugent à coups de déplacements, de pokes et de feintes, en se disputant l'espace, jusqu'à ce que l'un d'eux décroche une ouverture et prenne l'initiative.</dd>
+              <dt class="element1">Neutral</dt>
+              <dd class="element2">Moment du match où personne n'a pris le dessus. Les joueurs se jaugent à coups de déplacements, de pokes et de feintes, en se disputant l'espace, jusqu'à ce que l'un d'eux décroche une ouverture et prenne l'initiative.</dd>
             </div>
           </dl>
 
@@ -297,7 +298,7 @@
               <dd class ="element2">Attaque rapide à portée moyenne, plutôt sûre quand elle est bloquée, utilisée pour occuper l'espace, sonder la défense adverse et gratter un peu de vie. C'est la base des footsies.</dd>
             </div>
             <div class="boite-definition">
-              <dt class="element1">Pressure/Pression/dt>
+              <dt class="element1">Pressure/Pression</dt>
               <dd class ="element2">Suite d'attaques, plus ou moins sûres, qui garde l'adversaire coincé en garde et l'empêche de reprendre l'initiative. Le but est de le pousser à la faute (abare, reversal, saut) pour le punir ou de lui imposer un mix-up.</dd>          
             </div>
           </dl>
@@ -336,15 +337,11 @@
             </div>
             <div class="boite-definition">
               <dt class="element1">Safe/Unsafe</dt>
-              <dd class ="element2">Un coup est safe quand le coup touche et qu'on a le temps d'esquiver. Au contraire un coup est unsafe qaund on peut se faire punir.</dd>
+              <dd class="element2">Un coup est safe quand l'adversaire ne peut pas le punir une fois qu'il est bloqué. Il est unsafe quand la récupération est assez longue pour permettre une punition garantie.</dd>
             </div>
             <div class="boite-definition">
               <dt class="element1">Setup</dt>
               <dd class ="element2">Coups préparés à l'avance.</dd> <!--Ancrer les mots importants-->
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Shoto</dt>
-              <dd class ="element2">Personnage qui regroupe 3 éléments clés: 1 dragon, 1 projectile, 1 tatsumaki </dd>
             </div>
           </dl>
 

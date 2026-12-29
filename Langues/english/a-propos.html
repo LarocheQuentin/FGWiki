@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FGWiki</title>
+  </head>
+  
+  <body>
+    <header>
+      <nav class="menu">
+        <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
+        <ul class="objets">
+          <li><a href="index.html">Menu</a></li>
+          <li><a href="glossaire.html">Glossaire</a></li>
+          <li><a href="framedata.html">Frame Data</a></li>
+          <li><a href="evenement.html">Evenement</a></li>
+          <li><a href="guide-debutant.html">Guide débutant</a></li>
+          <li><a href="a-propos.html">A propos</a></li>
+          <li><a href="mention-legale.html">Mentions légales</a></li>
+        </ul>
+        <a href="#" class="bouton">Rechercher</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>A propos</h1>
+
+      <section id="a-propos-principal">
+        <h2>Quentin et Tylian</h2>
+        <img class="photo" src="img/apropos.jpg" alt="Quentin et Tylian">
+        <h3>deux sacré loustiques !</h3>
+      </section>
+
+      <section id="a-propos-secondaire">
+        <h2>Laroche Quentin</h2>
+        <img class="photo" id="PhotoQuentin" src="img/apropos2.jpg" alt="Quentin">
+      </section>
+
+      <section id="a-propos-tertiare">
+        <h2>Guillemot Tylian</h2>
+        <img class="photo" id="PhotoTylian" src="img/phot
+        oTylian.png" alt="Tylian">
+      </section>
+
+      <section id="formulaire" class="Formulaire">
+        <h2>Formulaire de contact</h2>
+
+        <!--
+          Le HTML ne fait que la partie visible du formulaire (front-end).
+          Pour recevoir les données, il faut un programme côté serveur (back-end) :
+          ici, le script post.php se contente d'afficher ce qu'il a reçu.
+        -->
+        <form action="https://www.codeausoleil.fr/coda/projet-cv/post.php" method="post">
+
+          <!-- <fieldset> regroupe des champs liés ; <legend> donne le nom du groupe -->
+          <fieldset>
+            <legend>Vos coordonnées</legend>
+
+            <p>
+              <!-- Le "for" du label correspond à l'"id" du champ -->
+              <label for="nom">Nom et prénom</label>
+              <input type="text" id="nom" name="nom" required>
+            </p>
+
+            <p>
+              <label for="email">Adresse e-mail</label>
+              <input type="email" id="email" name="email"
+                     placeholder="prenom.nom@exemple.fr" required>
+            </p>
+
+            <p>
+              <label for="entreprise">Entreprise (facultatif)</label>
+              <input type="text" id="entreprise" name="entreprise">
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Votre message</legend>
+
+            <p>
+              <label for="motif">Motif</label>
+              <select id="motif" name="motif" required>
+                <option value="">-- Choisissez un motif --</option>
+                <option value="stage">Proposition de stage gaming</option>
+                <option value="Tournois">Tournois</option>
+                <option value="Questions">Question sur un projet</option>
+                <option value="Collaboration">Demande de Collaboration</option>
+                <option value="autre">Autre</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </p>
+          </fieldset>
+
+          <p>
+            <input type="checkbox" id="consentement" name="consentement" required>
+            <label for="consentement">
+              J'accepte que mes informations soient utilisées pour me recontacter.
+            </label>
+          </p>
+
+          <p>
+            <button type="submit">Envoyer</button>
+          </p>
+
+        </form>
+      </section >
+      <br>
+      <br>
+      <section class="Tableau">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Langue</th>
+            <th scope="col">Niveau</th>
+            <th scope="col">Certification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Français</td>
+            <td>Langue maternelle</td>
+            <td>Aucune</td>
+          </tr>
+          <tr>
+            <td>Anglais</td>
+            <td>B2</td>
+            <td>TOEIC (850 points)</td>
+          </tr>
+          <tr>
+            <td>Espagnol</td>
+            <td>A2</td>
+            <td>Aucune</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    </main>

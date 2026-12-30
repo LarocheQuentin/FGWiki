@@ -1,428 +1,655 @@
 <!doctype html>
 <html lang="fr">
 
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FGWiki</title>
-  </head>
-  
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:," />
+  <script src="glossaire.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FGWiki</title>
+</head>
 
-    <header>
-      <nav class="menu">
-        <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
-        <ul class="objets">
-          <li><a href="index.html">Menu</a></li>
-          <li><a href="glossaire.html">Glossaire</a></li>
-          <li><a href="framedata.html">Frame Data</a></li>
-          <li><a href="evenement.html">Evenement</a></li>
-          <li><a href="guide-debutant.html">Guide débutant</a></li>
-          <li><a href="a-propos.html">A propos</a></li>
-          <li><a href="mention-legale.html">Mentions légales</a></li>
-        </ul>
-        <a href="#" class="bouton">Rechercher</a>
-      </nav>
-    </header>
-  
-    <main class="main-glossaire">
-      <h1>Glossaire</h1>
-        <nav class="alphabet">
-          <a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#F">F</a><a href="#G">G</a><a href="#H">H</a><a href="#I">I</a><a href="#J">J</a><a href="#K">K</a><a href="#L">L</a><a href="#M">M</a><a href="#N">N</a><a href="#O">O</a><a href="#P">P</a><a href="#R">R</a><a href="#S">S</a><a href="#T">T</a><a href="#U">U</a><a href="#W">W</a><a href="#Z">Z</a>
-        </nav>
-        <section class="glossaire">
+<body>
+  <header>
+    <nav class="menu">
+      <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
+      <ul class="objets">
+        <li><a href="index.html">Menu</a></li>
+        <li><a href="glossaire.html" aria-current="page">Glossaire</a></li>
+        <li><a href="framedata.html">Frame Data</a></li>
+        <li><a href="evenement.html">Evenements</a></li>
+        <li><a href="guide-debutant.html">Guide débutant</a></li>
+        <li><a href="a-propos.html">A propos</a></li>
+        <li><a href="mention-legale.html">Mentions légales</a></li>
+      </ul>
+      <a href="#" class="bouton">Rechercher</a>
+    </nav>
+  </header>
+
+  <main class="main-glossaire">
+    <h1>Glossaire</h1>
+    <nav class="alphabet">
+      <a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#F">F</a><a
+        href="#G">G</a><a href="#H">H</a><a href="#I">I</a><a href="#J">J</a><a href="#K">K</a><a href="#L">L</a><a
+        href="#M">M</a><a href="#N">N</a><a href="#O">O</a><a href="#P">P</a><a href="#R">R</a><a href="#S">S</a><a
+        href="#T">T</a><a href="#U">U</a><a href="#W">W</a><a href="#Z">Z</a>
+    </nav>
+    <section class="glossaire">
+      <div class="carrousel">
+        <button class="fleche" id="prev" aria-label="Mot précédent">&#8592;</button>
+        <div class="zone-boites">
           <dl class="boite-alphabet" id="A">
-            <div class="boite-definition">
-                <dt class="element1">Abare</dt>
-                <dd class ="element2">Lancer ses attaques alors qu'on est théoriquement en désavantage (après un -2, en sortie de stun, au réveil), en pariant que l'adversaire laisse un trou dans sa pression. Si ça touche, surtout en Counter Hit, on peut renverser la situation avec un gros combo. Si l'adversaire anticipe, on se fait punir. On utilise donc son coup le plus rapide, par intermittence et en connaissant les habitudes de l'adversaire, sinon on devient prévisible. Bloquer, reversal ou esquiver restent les alternatives plus sûres.</dd>
+            <div class="boite-definition" id="terme-abare">
+              <dt class="element1">Abare</dt>
+              <dd class="element2">
+                <p>Attaquer alors qu’on est en désavantage (après un -2, en sortie de stun, à la relevée), en pariant
+                  sur
+                  un trou dans la pression adverse. Si ça touche, surtout en counter hit, on peut renverser la situation
+                  avec un gros combo. Si l’adversaire l’anticipe, on se fait punir. On utilise donc son coup le plus
+                  rapide, de temps en temps et selon les habitudes adverses. Bloquer, faire un reversal ou esquiver
+                  restent des alternatives plus sûres.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Active Frames</dt>
-                <dd class ="element2">Les frames pendant lesquelles la hitbox d'un coup est active, où il peut réellement toucher l'adversaire. Elles se situent entre le startup (préparation du coup) et le recovery (récupération). Plus un coup a d'active frames, plus il est facile à placer, par exemple contre un adversaire qui se relève (okizeme).</dd> <!--Ancrer les mots importants-->
+            <div class="boite-definition" id="terme-active-frames">
+              <dt class="element1">Active frames</dt>
+              <dd class="element2">
+                <p>Les frames pendant lesquelles la hitbox d’un coup peut réellement toucher. Elles se situent entre le
+                  startup (préparation) et le recovery (récupération). Plus un coup en a, plus il est facile à placer,
+                  par exemple contre un adversaire qui se relève (okizeme).</p>
+                <video src="video/Framedata.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’active frames"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Air Control</dt>
-                <dd class ="element2">possibilité d'infléchir légèrement sa trajectoire lorsqu'on est projeté en l'air (launch ou juggle), afin d'esquiver certains enchaînements adverses ou de changer son point de retombée. Son efficacité varie beaucoup d'un jeu à l'autre, et il peut même être totalement absent.</dd><!--Ancrer les mots importants-->
+            <div class="boite-definition" id="terme-air-control">
+              <dt class="element1">Air control</dt>
+              <dd class="element2">
+                <p>Possibilité d’infléchir légèrement sa trajectoire lorsqu’on est projeté en l’air (launch ou juggle),
+                  pour esquiver certains enchaînements ou changer son point de retombée. Son efficacité varie beaucoup
+                  d’un jeu à l’autre, et il peut être totalement absent.</p>
+                <video src="video/AirControl.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’air control"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Air-to-Air</dt>
-                <dd class ="element2">situation où les deux personnages sont en l'air en même temps, généralement lors d'un duel de sauts. Un bon coup anti-air-to-air permet de dominer les sauts adverses et de garder le contrôle du neutral, d'où l'intérêt d'avoir un coup aérien rapide et avec une bonne hitbox.</dd><!--Ancrer les mots importants-->
+            <div class="boite-definition" id="terme-air-to-air">
+              <dt class="element1">Air-to-air</dt>
+              <dd class="element2">
+                <p>Situation où les deux personnages s’affrontent en l’air, généralement lors d’un duel de sauts. Un bon
+                  coup air-to-air, rapide et doté d’une bonne hitbox, permet de dominer les sauts adverses et de garder
+                  le contrôle du neutral.</p>
+                <video src="video/Air-to-Air.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’air-to-air"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Anti-air</dt>
-                <dd class ="element2">coup ou mouvement conçu pour punir les sauts adverses, par exemple un shoryuken, un gros normal vertical ou un coup aérien prioritaire. Son but est de décourager l'adversaire de sauter, ce qui vous permet de garder le contrôle du neutral.</dd><!--Ancrer les mots importants-->
+            <div class="boite-definition" id="terme-anti-air">
+              <dt class="element1">Anti-air</dt>
+              <dd class="element2">
+                <p>Coup conçu pour punir les sauts adverses, par exemple un shoryuken, un gros coup normal vertical ou
+                  un coup aérien prioritaire. Il décourage l’adversaire de sauter et aide à garder le contrôle du
+                  neutral.</p>
+                <video src="video/Anti-air.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’anti-air"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Armor</dt>
-                <dd class ="element2">coup capable d'encaisser un ou plusieurs impacts sans être interrompu, ce qui permet de traverser une attaque adverse et de toucher quand même. Il est souvent lié à une ressource (jauge) ou à un mode spécifique (Armor Mode), et reste généralement vulnérable aux coups multiples ou aux projections.</dd><!--Ancrer les mots importants-->          
+            <div class="boite-definition" id="terme-armor">
+              <dt class="element1">Armor</dt>
+              <dd class="element2">
+                <p>Propriété d’un coup capable d’encaisser un ou plusieurs impacts sans être interrompu, pour traverser
+                  une attaque et toucher quand même. Elle est parfois liée à une jauge ou à un mode spécifique, et reste
+                  généralement vulnérable aux coups multiples ou aux chopes.</p>
+                <video src="video/Armor.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’armor"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="B">
-            <div class="boite-definition">
-                <dt class="element1">Backdash</dt>
-                <dd class ="element2">petit déplacement rapide vers l'arrière, souvent invincible durant quelques frames au début de l'action. Il sert à sortir de la pression adverse ou à faire whiffer (rater) un coup pour le punir ensuite. Attention : une fois les frames d'invincibilité terminées, on reste vulnérable pendant la récupération, donc l'abuser le rend facile à lire.</dd>
+            <div class="boite-definition" id="terme-backdash">
+              <dt class="element1">Backdash</dt>
+              <dd class="element2">
+                <p>Petit déplacement rapide vers l’arrière, souvent invincible pendant quelques frames au début. Il sert
+                  à sortir de la pression ou à faire rater un coup (whiff) pour le punir. Une fois l’invincibilité
+                  terminée, on reste vulnérable : en abuser le rend facile à lire.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Blockstun</dt>
-                <dd class ="element2">durée pendant laquelle on reste immobilisé en garde après avoir bloqué un coup, sans pouvoir agir. Plus elle est longue, plus l'attaquant a de temps pour enchaîner et maintenir la pression, d'où son lien direct avec le frame advantage.</dd>
-            </div>  
-            <div class="boite-definition">
-                <dt class="element1">BnB(Bread and Butter)</dt>
-                <dd class ="element2">combo « de base » d'un personnage, simple et fiable, que l'on doit pouvoir sortir à 100 % en match. Il n'est pas forcément le plus optimal ni le plus spectaculaire, mais c'est lui qu'on place le plus souvent, et c'est donc la première chose à apprendre avant de passer aux combos plus avancés.</dd>
+            <div class="boite-definition" id="terme-blockstun">
+              <dt class="element1">Blockstun</dt>
+              <dd class="element2">
+                <p>Durée pendant laquelle on reste immobilisé en garde après avoir bloqué un coup. Plus elle est longue,
+                  plus l’attaquant a de temps pour enchaîner, d’où son lien direct avec le frame advantage.</p>
+                <video src="video/Blockstun.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de blockstun"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
-                <dt class="element1">Bourrer</dt>
-                <dd class ="element2">attaquer en rafale, sans trop se soucier du risque, pour submerger l'adversaire et le pousser à la faute. Le but est de ne lui laisser aucun répit afin qu'il craque sous la pression. C'est efficace contre un joueur nerveux, mais ça devient dangereux face à un adversaire qui reste calme, bloque bien et punit les trous.</dd>
+            <div class="boite-definition" id="terme-bnb">
+              <dt class="element1">BnB (bread and butter)</dt>
+              <dd class="element2">
+                <p>Combo de base d’un personnage, simple et fiable, qu’on doit pouvoir sortir à 100 % en match. Il n’est
+                  pas forcément le plus optimal, mais c’est celui qu’on place le plus souvent, et donc le premier à
+                  apprendre.</p>
+              </dd>
             </div>
-            <div class="boite-definition">  
-                <dt class="element1">Buffer</dt>
-                <dd class ="element2">technique qui consiste à entrer à l'avance la commande d'un spécial ou d'un super pendant l'animation d'un coup (un poke, par exemple), de sorte qu'il sorte immédiatement si le coup touche ou est bloqué. Cela permet d'enchaîner sans délai et de rendre les combos plus réguliers. Si le coup whiffe, on peut même annuler l'entrée selon les jeux, d'où l'importance de bien connaître la fenêtre de buffer de chacun.</dd>          
+            <div class="boite-definition" id="terme-buffer">
+              <dt class="element1">Buffer</dt>
+              <dd class="element2">
+                <p>Technique qui consiste à entrer à l’avance la commande d’un spécial ou d’un super pendant l’animation
+                  d’un autre coup, pour qu’il sorte sans délai. Cela rend les combos plus réguliers. La fenêtre de
+                  buffer varie d’un jeu à l’autre.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="C">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-cancel">
               <dt class="element1">Cancel</dt>
-              <dd class ="element2">Interrompre l'animation d'un coup pour enchaîner directement sur un autre mouvement (spécial, super, dash, etc.). Cela permet de supprimer une partie de la récupération et de relier des coups qui ne s'enchaîneraient pas autrement. C'est le socle du système de combos dans de nombreux jeux, mais les règles (quels coups sont cancelables, sur touche ou sur garde, avec ou sans jauge) varient beaucoup d'un jeu à l'autre.</dd> 
+              <dd class="element2">
+                <p>Interrompre l’animation d’un coup pour enchaîner directement sur une autre action (spécial, super,
+                  dash, etc.). Cela supprime une partie de la récupération et permet de relier des coups. C’est un
+                  pilier des combos, mais les règles varient beaucoup d’un jeu à l’autre.</p>
+                <video src="video/Cancel.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de cancel"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-charge">
               <dt class="element1">Charge</dt>
-              <dd class ="element2">Spécial qui demande de maintenir une direction (arrière ou bas) pendant un court instant, puis de la relâcher vers l'avant ou le haut en appuyant sur un bouton, comme le Sonic Boom de Guile. Ce système impose de penser sa charge à l'avance : on peut rester en garde tout en chargeant, mais se déplacer ou sauter la fait perdre. Les personnages à charge sont souvent des zoneurs ou des défenseurs solides, avec des outils puissants mais plus prévisibles.</dd>
+              <dd class="element2">
+                <p>Coup spécial qui demande de maintenir arrière ou bas un court instant, puis d’appuyer sur la
+                  direction opposée avec un bouton, comme le Sonic Boom de Guile. Il faut donc préparer sa charge : on
+                  peut bloquer en chargeant, mais avancer ou sauter la fait généralement perdre. Les personnages à
+                  charge sont souvent des zoneurs ou des défenseurs solides.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-chip-damage">
               <dt class="element1">Chip damage</dt>
-              <dd class ="element2">Attaque qui inflige des dégats à l'adversaire même lorsqu'il bloque, généralement par des coups spéciaux ou des supers. Pris isolément, ils paraissent anodins, mais ils s'accumulent et peuvent donner le coup de grâce à un adversaire presque à court de vie. Ils poussent aussi à la faute : un joueur qui sait qu'il peut mourir en bloquant sera tenté de prendre des risques, ce qui le rend plus facile à piéger.</dd>
+              <dd class="element2">
+                <p>Dégâts infligés même quand l’adversaire bloque, généralement par des spéciaux ou des supers. Faibles
+                  isolément, ils s’accumulent et peuvent parfois donner le coup de grâce. Ils poussent un adversaire
+                  presque à court de vie à prendre des risques.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Chope/Throw/Grab</dt>
-              <dd class ="element2">Saisie à courte portée qui passe à travers la garde, mais perd généralement face à un coup normal lancé au bon moment. Elle sert à punir un adversaire qui bloque trop, et peut souvent être « techée » (tech), c'est-à-dire neutralisée si l'adversaire entre la commande de chope au même instant. Les command grabs sont des chopes spéciales, plus puissantes : elles ne se tech pas toujours et infligent de gros dégâts, mais restent risquées si elles sont mal placées.</dd>
+            <div class="boite-definition" id="terme-chope">
+              <dt class="element1">Chope / throw / grab</dt>
+              <dd class="element2">
+                <p>Saisie à courte portée qui passe à travers la garde. Elle punit un adversaire qui bloque trop et peut
+                  souvent être déchopée (tech) avec la bonne commande au bon moment. Les command grabs sont des chopes
+                  spéciales plus puissantes, généralement impossibles à déchoper, mais risquées si on les rate.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-corner">
               <dt class="element1">Corner</dt>
-              <dd class ="element2">Le coin de l'écran, où le personnage ne peut plus reculer. Y coincer l'adversaire réduit fortement ses options (plus de backdash ni de recul pour sortir de la pression), ce qui augmente votre pression et votre potentiel de dégâts, car certains combos ne fonctionnent qu'en coin. À l'inverse, s'y retrouver soi-même est dangereux : il faut alors chercher à en sortir via un reversal, un saut ou un échange de position.</dd>
+              <dd class="element2">
+                <p>Le coin de l’écran, où l’on ne peut plus reculer. Y coincer l’adversaire réduit ses options et
+                  augmente la pression et les dégâts possibles. Si l’on s’y retrouve, il faut chercher à en sortir avec
+                  un reversal, un saut ou un échange de position.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Counter Hit</dt>
-              <dd class ="element2">Touche portée sur un adversaire pendant le startup ou les active frames de sa propre attaque, avant qu'il n'ait fini son action. Elle donne en général des bonus : plus de hitstun, plus de dégâts, et parfois des combos ou des follow-ups impossibles sur un coup normal. C'est ce qui rend l'abare, le poke et le fait de punir une impatience si rentables, mais aussi ce qui rend risqué de lancer un coup lent ou prévisible au mauvais moment.</dd>
+            <div class="boite-definition" id="terme-counter-hit">
+              <dt class="element1">Counter hit</dt>
+              <dd class="element2">
+                <p>Coup qui touche un adversaire pendant le startup ou les active frames de sa propre attaque. Il donne
+                  en général des bonus : plus de hitstun, plus de dégâts et parfois de nouveaux combos. C’est ce qui
+                  rend risqué un coup lent lancé au mauvais moment.</p>
+                <video src="video/Counter.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de counter hit"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-cross-up">
               <dt class="element1">Cross-up</dt>
-              <dd class ="element2">Attaque, généralement lancée en sautant par-dessus l'adversaire, qui touche au moment où l'on change de côté, de sorte qu'il faut bloquer dans la direction inverse de celle attendue. Le défenseur doit lire à la dernière seconde de quel côté arrive le coup, ce qui crée un vrai mix-up. Très utilisé en okizeme (pression sur un adversaire au sol), il se contre par un anti-air bien placé, un reversal, ou en apprenant à repérer l'ombre et la hauteur du saut pour anticiper le bon côté de garde.</dd>
+              <dd class="element2">
+                <p>Attaque, souvent sautée par-dessus l’adversaire, qui touche au moment où l’on change de côté : il
+                  faut alors bloquer dans la direction inverse. Très utilisée en okizeme, elle se contre avec un
+                  anti-air, un reversal ou une bonne lecture de la trajectoire.</p>
+                <video src="video/Cross-up.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de cross-up"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-crouch">
               <dt class="element1">Crouch</dt>
-              <dd class ="element2">Position accroupie du personnage,obtenue en maintenant le bas.Réduit souvent la hurtbox,ce qui permet d'esquiver certains projectiles ou coups hauts.On bloque aussi en position accroupie contre les attaques basses et moyennes, mais on reste vulnérable aux coups qui touchent en hauteur (overhead)</dd>
+              <dd class="element2">
+                <p>Position accroupie, obtenue en maintenant bas. Elle réduit souvent la hurtbox, ce qui permet d’éviter
+                  certains projectiles ou coups hauts. La garde accroupie bloque les attaques low et mid, mais pas les
+                  overheads.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="D">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-damage-scaling">
               <dt class="element1">Damage scaling</dt>
-              <dd class ="element2">Réduction progressive des dégâts au fil d'un même combo, chaque coup supplémentaire infligeant un pourcentage moindre du total.Les règles varient selon les jeux : le scaling peut dépendre du nombre de coups, du type de coup utilisé (certains spéciaux ou starters en subissent plus ou moins) ou de l'état du combo.</dd>
+              <dd class="element2">
+                <p>Réduction progressive des dégâts au fil d’un combo. Les règles varient selon les jeux : nombre de
+                  coups, type de coup, starter utilisé.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-delay">
               <dt class="element1">Delay</dt>
-              <dd class ="element2">Technique qui consiste à retarder légèrement un coup au sein d'un string ou d'une pression, pour casser le rythme que l'adversaire attend. Celui qui mash, backdash ou tente de sortir de la pression au timing habituel se fait alors attraper en Counter Hit. C'est l'outil idéal contre un adversaire qui abare trop, mais il crée aussi un petit trou dans votre pression : un delay trop long peut donc laisser à l'adversaire la place de reprendre la main.</dd>
+              <dd class="element2">
+                <p>Retarder légèrement un coup dans un string pour casser le rythme attendu. Celui qui mash ou tente de
+                  sortir au timing habituel se fait alors toucher. Un delay trop long laisse toutefois à l’adversaire la
+                  place de reprendre la main.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-dp">
               <dt class="element1">DP (Dragon Punch)</dt>
-              <dd class ="element2">Abréviation tirée du Shoryuken de Street Fighter (commande 623 + poing), devenue par extension le nom de tout coup vertical invincible servant d'anti-air ou de reversal. Il est idéal pour sortir de la pression ou punir un saut, mais très risqué s'il est raté : s'il est bloqué ou whiffe, la longue récupération permet à l'adversaire de le punir lourdement. Mieux vaut donc ne pas l'utiliser en boucle, sous peine de se faire baiter.</dd>
+              <dd class="element2">
+                <p>Nom tiré du shoryuken de Street Fighter (623 + poing), étendu aux coups montants souvent invincibles
+                  qui servent d’anti-air ou de reversal. S’il est bloqué ou raté, sa longue récupération permet une
+                  lourde punition.</p>
+                <video src="video/Anti-air.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de DP"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="E">
-            <div class="boite-definition">
-              <dt class="element1">Execution (Exé)</dt>
-              <dd class ="element2">Aptitude à sortir des inputs exigeants et des combos difficiles sans les rater en vrai match, avec la pression et le stress que cela implique, et pas seulement en mode entraînement. Elle se forge à force de répétitions, jusqu'à ce que les manipulations deviennent un réflexe. Mais une bonne exé ne remplace pas la compréhension du jeu : mieux vaut souvent un combo simple et fiable qu'un enchaînement impressionnant que l'on réussit une fois sur deux.</dd>
+            <div class="boite-definition" id="terme-execution">
+              <dt class="element1">Execution (exé)</dt>
+              <dd class="element2">
+                <p>Aptitude à sortir des inputs et des combos difficiles en vrai match, sous pression. Elle se forge par
+                  la répétition. Un combo simple et fiable vaut souvent mieux qu’un enchaînement réussi une fois sur
+                  deux.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="F">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-footsies">
               <dt class="element1">Footsies</dt>
-              <dd class ="element2">Phase de neutral jouée à moyenne distance, où chaque joueur teste l'autre avec des pokes, des déplacements et des feintes pour décrocher une ouverture propre. Tout l'enjeu est de maîtriser l'espace : on place ses coups pile à la limite de leur portée, ou on pousse l'adversaire à whiffer pour le punir aussitôt. Ici, la connaissance de la range et de la vitesse de ses outils, ainsi que la patience et la lecture est primordial.</dd>
+              <dd class="element2">
+                <p>Phase de neutral à moyenne distance, où chacun teste l’autre avec des pokes, des déplacements et des
+                  feintes. On place ses coups à la limite de leur portée, ou on pousse l’adversaire à whiffer pour le
+                  punir. La portée, la patience et la lecture sont primordiales.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-frame">
               <dt class="element1">Frame</dt>
-              <dd class ="element2">Unité de temps de base des jeux de combat.A 60 FPS,une frame dure 1/60e de seconde.Chaque action (startup, active frames, recovery, blockstun…) se mesure en frames, ce qui permet de comparer précisément la vitesse des coups et de savoir qui agit en premier. Un coup « 5 frames » sort donc en un douzième de seconde environ, et c'est cette précision qui fonde toute la notion de frame advantage. </dd>
+              <dd class="element2">
+                <p>Unité de temps des jeux de combat. À 60 FPS, une frame dure 1/60 de seconde. Un coup en 5 frames sort
+                  donc en un douzième de seconde environ.</p>
+                <video src="video/Frames.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de frames"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-frame-data">
               <dt class="element1">Frame data</dt>
-              <dd class ="element2">Tableau qui indique, pour chaque coup, son startup, ses active frames, son recovery et son avantage on hit / on block. Il sert à savoir quels coups sont rapides, sûrs ou punissables.</dd>
+              <dd class="element2">
+                <p>Données qui indiquent, pour chaque coup, son startup, ses active frames, son recovery et son avantage
+                  on hit et on block. Elles montrent quels coups sont rapides, sûrs ou punissables.</p>
+                <img class="photo" id="Photo_Framedata" src="img/Framedata.PNG" alt="Tableau de frame data">
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-frame-trap">
               <dt class="element1">Frame trap</dt>
-              <dd class ="element2">Enchaînement qui laisse un tout petit trou entre deux coups pour inciter l'adversaire à appuyer, afin de le toucher en Counter Hit. Pour le contrer, mieux vaut bloquer que d'abarer à chaque trou apparent.</dd>
+              <dd class="element2">
+                <p>Enchaînement qui laisse un tout petit trou pour inciter l’adversaire à appuyer, afin de le toucher en
+                  counter hit. Pour le contrer, mieux vaut bloquer qu’abarer à chaque trou apparent.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="G">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-grappler">
               <dt class="element1">Grappler</dt>
-              <dd class ="element2">Archétype de personnage centré sur les chopes, en particulier les command grabs. Souvent lent et massif, il compense par des dégâts très élevés dès qu'il arrive au corps à corps. Son défi est d'approcher sans se faire toucher, et une fois collé à l'adversaire, il le force à deviner entre bloquer, sauter ou abarer.</dd>
+              <dd class="element2">
+                <p>Archétype centré sur les chopes, en particulier les command grabs. Souvent lent et massif, il fait de
+                  très gros dégâts au corps à corps. Son défi est d’approcher ; une fois collé, il force l’adversaire à
+                  deviner.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Gratter</dt>
-              <dd class ="element2">Infliger volontairement des chip damage pour grignoter la barre de vie de l'adversaire, surtout en fin de round quand il est presque K.O. On utilise pour cela des spéciaux ou des supers, qui font des dégâts même bloqués, afin d'achever sans avoir à toucher. Le défenseur se retrouve alors coincé : bloquer ne suffit plus, il doit prendre un risque (abarer, sauter, reversal) pour s'en sortir.</dd>
-            </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-guard-crush">
               <dt class="element1">Guard crush</dt>
-              <dd class ="element2">Situation où la garde de l'adversaire se brise, soit parce que sa jauge de garde est épuisée à force d'encaisser des coups bloqués, soit à cause d'un coup spécial conçu pour la casser. Il se retrouve alors étourdi et sans défense, ce qui offre une ouverture gratuite pour placer un combo. Pour l'éviter, il faut alterner entre bloquer et reprendre l'initiative (esquive, reversal, retour au neutral) avant que la jauge ne soit vide.</dd>
+              <dd class="element2">
+                <p>La garde se brise, parce que sa jauge est épuisée ou à cause d’un coup spécial. Le défenseur reste
+                  alors sans défense, ce qui offre un combo à l’attaquant.</p>
+                <video src="video/Guard crush.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de guard crush"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="H">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-hard-knockdown">
               <dt class="element1">Hard knockdown</dt>
-              <dd class ="element2">Renversement qui empêche l'adversaire de se relever rapidement ou de choisir sa façon de se relever (pas de quick rise ni de roulade). Il reste au sol un temps fixe, ce qui permet à l'attaquant de préparer un setup d'okizeme très favorable.</dd>
+              <dd class="element2">
+                <p>Mise au sol qui empêche de se relever rapidement ou de choisir sa relevée. Elle laisse à l’attaquant
+                  le temps de préparer son okizeme.</p>
+                <video src="video/HKD.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de hard knockdown"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-hitbox">
               <dt class="element1">Hitbox</dt>
-              <dd class ="element2">Zone invisible qui représente la partie dangereuse d'une attaque. Quand elle touche la hurtbox de l'adversaire (la zone où il peut être touché), le coup connecte.</dd>
+              <dd class="element2">
+                <p>Zone invisible qui représente la partie dangereuse d’une attaque. Quand elle touche la hurtbox
+                  adverse, le coup connecte.</p>
+                <video src="video/Hitbox_Hurtbox.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de hitbox"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Hitstun/Blockstun</dt>
-              <dd class ="element2">Temps pendant lequel un personnage est immobilisé après avoir pris un coup (hitstun) ou l'avoir bloqué (blockstun). C'est ce qui détermine si un combo ou une pression peut s'enchaîner sans que l'adversaire puisse réagir.</dd>
+            <div class="boite-definition" id="terme-hitstun">
+              <dt class="element1">Hitstun / blockstun</dt>
+              <dd class="element2">
+                <p>Temps pendant lequel un personnage est immobilisé après avoir pris un coup (hitstun) ou l’avoir
+                  bloqué (blockstun). Il détermine si un combo ou une pression peut continuer.</p>
+                <video src="video/Blockstun.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de hitstun et blockstun"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-hurtbox">
               <dt class="element1">Hurtbox</dt>
-              <dd class ="element2">Zone invisible du personnage où il peut être touché. Certains coups la réduisent (ils passent sous une attaque), d'autres l'étendent (ils exposent un bras ou une jambe au contre).</dd>
+              <dd class="element2">
+                <p>Zone invisible où le personnage peut être touché. Certains coups la réduisent pour passer sous une
+                  attaque, d’autres l’étendent en exposant un bras ou une jambe.</p>
+                <video src="video/Hitbox_Hurtbox.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de hurtbox"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="I">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-input">
               <dt class="element1">Input</dt>
-              <dd class ="element2">Commande entrée sur la manette ou le stick pour sortir un coup (quart de cercle, 623, 360, etc.). Certains jeux proposent des « shortcuts » plus permissifs.</dd>
+              <dd class="element2">
+                <p>Commande entrée à la manette ou au stick pour sortir un coup (quart de cercle, 623, 360, etc.).
+                  Certains jeux proposent des raccourcis plus permissifs.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-input-lag">
               <dt class="element1">Input lag</dt>
-              <dd class ="element2">Délai entre l'appui sur un bouton et l'action à l'écran, causé par le jeu, l'écran ou le netcode en ligne. Même de quelques frames, il rend les timings plus difficiles à tenir.</dd>
+              <dd class="element2">
+                <p>Délai entre l’appui sur un bouton et l’action à l’écran, causé par le jeu, le matériel ou la
+                  connexion. Il rend les timings plus difficiles.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-i-frames">
               <dt class="element1">I-frames</dt>
-              <dd class ="element2">Frames pendant lesquelles le personnage est invincible. Cruciales sur les reversals et certains mouvements défensifs, elles permettent de traverser une attaque adverse.</dd>
+              <dd class="element2">
+                <p>Frames pendant lesquelles le personnage est invincible. Cruciales sur les reversals, elles permettent
+                  de traverser une attaque.</p>
+                <video src="video/Anti-air.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’i-frames"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="J">
-            <div class="boite-definition">
-              <dt class="element1">Just guard</dt>
-              <dd class ="element2">Parade active qui demande de bloquer à la frame près, au moment exact de l'impact. Réussie, elle neutralise le coup et donne souvent un avantage ou une punition garantie ; ratée, on encaisse le coup.</dd>
-            </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-juggle">
               <dt class="element1">Juggle</dt>
-              <dd class ="element2">Enchaînement de coups portés à un adversaire qui est déjà projeté en l'air, par exemple après un launcher ou une chope. Les limites imposées (nombre de touches, dégâts, hauteur) changent fortement d'un jeu à l'autre.</dd>
+              <dd class="element2">
+                <p>Enchaînement sur un adversaire déjà projeté en l’air, par exemple après un launcher. Les limites
+                  changent fortement d’un jeu à l’autre.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="K">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-kara-cancel">
               <dt class="element1">Kara cancel</dt>
-              <dd class ="element2">Annuler un coup normal dès ses premières frames pour récupérer son petit déplacement vers l'avant, juste avant de lancer une autre action. Cela permet par exemple d'étendre la portée d'une chope ou d'un spécial.</dd>
+              <dd class="element2">
+                <p>Annuler un coup normal dès ses premières frames pour profiter de son petit déplacement, par exemple
+                  afin d’étendre la portée d’une chope ou d’un spécial.</p>
+                <video src="video/Karacancel.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de kara cancel"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="L">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-launcher">
               <dt class="element1">Launcher</dt>
-              <dd class ="element2">Coup qui envoie l'adversaire dans les airs pour pouvoir enchaîner avec un juggle.</dd>
+              <dd class="element2">
+                <p>Coup qui envoie l’adversaire en l’air pour enchaîner avec un juggle.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-link">
               <dt class="element1">Link</dt>
-              <dd class ="element2">Enchaînement où le second coup est lancé après la fin de la récupération du premier, dans une fenêtre de timing très stricte (parfois seulement 1 à 3 frames). À l'inverse d'un cancel, rien n'est annulé : il faut donc un bon timing et une bonne exé.</dd>
+              <dd class="element2">
+                <p>Enchaînement où le second coup est lancé après la récupération du premier, souvent dans une fenêtre
+                  très courte. Contrairement au cancel, rien n’est annulé.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-loop">
               <dt class="element1">Loop</dt>
-              <dd class ="element2">Séquence de combo que l'on peut répéter plusieurs fois d'affilée, tant que les limites du juggle (et le damage scaling) le permettent. Elle sert à allonger le combo et à gonfler les dégâts, mais exige souvent une bonne exé.</dd>
+              <dd class="element2">
+                <p>Séquence de combo répétable plusieurs fois, tant que les limites du jeu le permettent. Elle augmente
+                  les dégâts, mais demande souvent une bonne exé.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-low">
               <dt class="element1">Low</dt>
-              <dd class ="element2">Coup qui doit être bloqué en position accroupie (garde basse). Avec l'overhead, il forme la base du mix-up high/low : le défenseur doit deviner s'il faut bloquer en haut ou en bas.</dd>
+              <dd class="element2">
+                <p>Coup qui doit être bloqué accroupi. Avec l’overhead, il forme la base du mix-up high/low.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="M">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-mash">
               <dt class="element1">Mash</dt>
-              <dd class ="element2">Enchaîner les appuis sur les boutons à toute vitesse, sans se soucier du bon moment.Ça peut piéger un adversaire distrait, mais à haut niveau, c'est lourdement puni.</dd>
+              <dd class="element2">
+                <p>Appuyer sur les boutons à toute vitesse sans se soucier du moment. Cela peut surprendre, mais se
+                  punit lourdement à haut niveau.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Match-up</dt>
-              <dd class ="element2">Opposition entre deux personnages, avec le rapport de forces qui en découle. Quand l'un des deux est légèrement favori, on dit que le match-up lui est favorable : sur dix matchs, il en gagnerait environ six.</dd>
-            </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-meaty">
               <dt class="element1">Meaty</dt>
-              <dd class ="element2">Coup lancé de façon à ce que ses active frames tombent pile au moment où l'adversaire se relève. Comme il touche très tôt, il laisse plus d'avantage en frames, ce qui permet d'enchaîner ou de battre la plupart des mashs et des reversals lents.</dd>
+              <dd class="element2">
+                <p>Coup dont les active frames tombent au moment où l’adversaire se relève. En touchant tard dans ses
+                  frames actives, il améliore l’avantage et peut battre les tentatives d’attaque au réveil.</p>
+                <video src="video/Meaty.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de meaty"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-mind-game">
               <dt class="element1">Mind game</dt>
-              <dd class ="element2">Jeu psychologique qui repose sur la lecture de l'adversaire, les feintes, les variations de rythme et l'exploitation de ses réflexes. On installe d'abord une habitude chez lui, puis on la casse au moment opportun pour le prendre à contre-pied.</dd>
+              <dd class="element2">
+                <p>Jeu psychologique fait de lectures, de feintes et de changements de rythme. On installe une habitude
+                  chez l’adversaire, puis on la casse.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-mix-up">
               <dt class="element1">Mix-up</dt>
-              <dd class ="element2">Phase d'attaque où plusieurs options valables (high/low, chope ou coup, cross-up ou non) se présentent à l'attaquant, ce qui force le défenseur à faire un choix à l'aveugle. Quand il est bien construit, on ne peut pas tout bloquer à coup sûr, et chaque mauvaise devinette coûte cher.</dd>
+              <dd class="element2">
+                <p>Situation d’attaque à plusieurs options (high/low, chope ou coup, cross-up ou non) qui force le
+                  défenseur à deviner. Chaque erreur peut coûter cher.</p>
+              </dd>
             </div>
           </dl>
-          
+
           <dl class="boite-alphabet" id="N">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-neutral">
               <dt class="element1">Neutral</dt>
-              <dd class="element2">Moment du match où personne n'a pris le dessus. Les joueurs se jaugent à coups de déplacements, de pokes et de feintes, en se disputant l'espace, jusqu'à ce que l'un d'eux décroche une ouverture et prenne l'initiative.</dd>
+              <dd class="element2">
+                <p>Moment où personne n’a l’avantage. Les joueurs se disputent l’espace avec des déplacements, des pokes
+                  et des feintes jusqu’à ce que l’un d’eux trouve une ouverture.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="O">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-okizeme">
               <dt class="element1">Okizeme</dt>
-              <dd class ="element2">Jeu offensif après un knockdown, où l'attaquant prépare un setup pour couvrir les options de relevée de l'adversaire et maintenir la pression.</dd>
+              <dd class="element2">
+                <p>Jeu offensif après une mise au sol : l’attaquant prépare un setup pour couvrir les options de relevée
+                  adverses et maintenir la pression.</p>
+                <video src="video/Okizeme.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’okizeme"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-otg">
               <dt class="element1">OTG (On The Ground)</dt>
-              <dd class ="element2">Attaque qui frappe un adversaire déjà allongé au sol. Elle sert à rallonger un combo ou à imposer une relevée désavantageuse, mais elle est généralement bridée (dégâts réduits, utilisable une seule fois par combo).</dd>
+              <dd class="element2">
+                <p>Attaque qui frappe un adversaire allongé. Elle sert à rallonger un combo ou à imposer une relevée
+                  désavantageuse, mais elle est souvent limitée (dégâts réduits, une fois par combo).</p>
+                <video src="video/OTG.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’OTG"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-overhead">
               <dt class="element1">Overhead</dt>
-              <dd class ="element2">Attaque qui doit se bloquer en garde haute, et qui passe donc à travers un adversaire accroupi. Associé au low, il forme le mix-up high/low : le défenseur doit choisir entre garder en haut ou en bas, et se trompe à ses dépens.</dd>
+              <dd class="element2">
+                <p>Attaque à bloquer debout, qui touche un adversaire en garde accroupie. Avec le low, elle forme le
+                  mix-up high/low.</p>
+                <video src="video/overhead.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple d’overhead"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="P">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-perfect-guard">
               <dt class="element1">Perfect guard</dt>
-              <dd class ="element2">Garde déclenchée à la frame près au moment de l'impact. Elle annule tout ou partie du chip damage et donne parfois un avantage ou de la jauge.</dd>
+              <dd class="element2">
+                <p>Garde déclenchée au moment précis de l’impact. Selon le jeu, elle réduit ou annule le chip damage, et
+                  donne parfois un avantage ou de la jauge.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-poke">
               <dt class="element1">Poke</dt>
-              <dd class ="element2">Attaque rapide à portée moyenne, plutôt sûre quand elle est bloquée, utilisée pour occuper l'espace, sonder la défense adverse et gratter un peu de vie. C'est la base des footsies.</dd>
+              <dd class="element2">
+                <p>Attaque rapide à moyenne portée, plutôt sûre en garde, qui sert à occuper l’espace, à sonder la
+                  défense et à gratter un peu de vie. C’est la base des footsies.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Pressure/Pression</dt>
-              <dd class ="element2">Suite d'attaques, plus ou moins sûres, qui garde l'adversaire coincé en garde et l'empêche de reprendre l'initiative. Le but est de le pousser à la faute (abare, reversal, saut) pour le punir ou de lui imposer un mix-up.</dd>          
+            <div class="boite-definition" id="terme-pression">
+              <dt class="element1">Pression (pressure)</dt>
+              <dd class="element2">
+                <p>Suite d’attaques qui garde l’adversaire en garde et l’empêche de reprendre l’initiative, pour le
+                  pousser à la faute ou lui imposer un mix-up.</p>
+                <video src="video/Pression.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de pression"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="R">
-            <div class="boite-definition">
-              <dt class="element1">Recover (frames)</dt>
-              <dd class ="element2">Frames qui terminent un coup, durant lesquelles le personnage est figé et ne peut rien lancer d'autre. Plus elles sont nombreuses, plus l'adversaire a de temps pour punir si le coup est bloqué ou rate sa cible.</dd>
+            <div class="boite-definition" id="terme-recovery">
+              <dt class="element1">Recovery (frames)</dt>
+              <dd class="element2">
+                <p>Frames qui terminent un coup, pendant lesquelles le personnage ne peut généralement rien faire
+                  d’autre. Plus elles sont nombreuses, plus le coup risque d’être puni.</p>
+                <video src="video/Framedata.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de recovery"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-reset">
               <dt class="element1">Reset</dt>
-              <dd class ="element2">Arrêter volontairement un combo avant sa fin optimale pour relancer une ouverture (mix-up, chope, nouveau starter) et tenter de faire plus de dégâts au total.</dd>
+              <dd class="element2">
+                <p>Arrêter volontairement un combo pour créer une nouvelle ouverture (mix-up, chope, nouveau starter) et
+                  tenter de faire plus de dégâts au total.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-reversal">
               <dt class="element1">Reversal</dt>
-              <dd class ="element2">Coup sorti à la toute première frame possible après un knockdown ou un blockstun, souvent invincible au startup, pour casser la pression ou un setup d'oki. Bloqué, il se paie cher.</dd>
+              <dd class="element2">
+                <p>Action sortie à la première frame possible après une mise au sol ou un blockstun, souvent avec un
+                  coup invincible, pour casser la pression. Bloqué, il se paie cher.</p>
+                <video src="video/Reversal.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de reversal"></video>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-rollback">
               <dt class="element1">Rollback netcode</dt>
-              <dd class ="element2">Netcode en ligne qui devine les inputs adverses et rectifie l'action si la prédiction se révèle fausse. Résultat : un jeu très fluide, proche du hors ligne.</dd>
+              <dd class="element2">
+                <p>Code réseau qui prédit les inputs adverses et corrige l’action si la prédiction est fausse. Il rend
+                  le jeu en ligne beaucoup plus réactif.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="S">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-shoto">
               <dt class="element1">Shoto</dt>
-              <dd class ="element2">Archétype à la Ryu/Ken, doté d'une fireball, d'un DP en anti-air et d'un coup d'avancée, pour un jeu complet axé sur le zoning à moyenne distance.</dd>
+              <dd class="element2">
+                <p>Archétype sur le modèle de Ryu et Ken, avec une boule de feu, un DP en anti-air et un coup qui
+                  avance. C’est un personnage polyvalent.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-spacing">
               <dt class="element1">Spacing</dt>
-              <dd class ="element2">Art de contrôler l'écart entre les deux personnages afin de se placer là où ses propres coups touchent, mais pas ceux de l'adversaire.</dd>
+              <dd class="element2">
+                <p>Art de gérer la distance pour se placer là où ses coups touchent, mais pas ceux de l’adversaire.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Stun/Dizzy</dt>
-              <dd class ="element2">Etat d'étourdissement total qui paralyse le personnage pendant un court instant, sans qu'il puisse bouger ni se défendre. L'adversaire en profite en général pour lui placer un combo gratuit.</dd>
+            <div class="boite-definition" id="terme-stun">
+              <dt class="element1">Stun / dizzy</dt>
+              <dd class="element2">
+                <p>État d’étourdissement pendant lequel le personnage ne peut ni bouger ni se défendre, ce qui offre un
+                  combo à l’adversaire.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Safe/Unsafe</dt>
-              <dd class="element2">Un coup est safe quand l'adversaire ne peut pas le punir une fois qu'il est bloqué. Il est unsafe quand la récupération est assez longue pour permettre une punition garantie.</dd>
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Setup</dt>
-              <dd class ="element2">Coups préparés à l'avance.</dd> <!--Ancrer les mots importants-->
+            <div class="boite-definition" id="terme-safe-unsafe">
+              <dt class="element1">Safe / unsafe</dt>
+              <dd class="element2">
+                <p>Un coup safe ne peut pas être puni une fois bloqué. Un coup unsafe laisse assez de temps à
+                  l’adversaire pour le punir, s’il est à portée.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="T">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-tag-team">
               <dt class="element1">Tag team</dt>
-              <dd class ="element2">Mode de jeu où l'on change de personnage pendant le combat.</dd>
+              <dd class="element2">
+                <p>Format de jeu où l’on change de personnage pendant le combat.</p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Tech Crouch / Tech Jump</dt>
-              <dd class ="element2">Coups qui touchent tous-le-temps sous le bord de carte ou les plateformes.</dd> <!--Ancrer les mots importants-->
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Tech roll</dt>
-              <dd class ="element2">Action qui permet de réduire les effets d'une chute.</dd>
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Tier-list</dt>
-              <dd class ="element2">Classement des personages selon leurs puissances théoriques.</dd>
-            </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-tick-throw">
               <dt class="element1">Tick throw</dt>
-              <dd class ="element2">Petit coups lancé dans la garde puis action de grabb.</dd> <!--Ancrer les mots importants-->
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Timing Window</dt>
-              <dd class ="element2">Fenêtre de temps dans laquelle un combo doit être placé.</dd>
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Turtle</dt>
-              <dd class ="element2">Style de jeu défensif qui attends l'adversaire et le punie à chaque erreur comises.</dd>
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Training</dt>
-              <dd class ="element2">Espace dédié pour tester le personage.</dd>
+              <dd class="element2">
+                <p>Coup rapide placé dans la garde, immédiatement suivi d’une chope pour surprendre un adversaire qui
+                  reste en garde.</p>
+                <video src="video/Tickthrow.mp4" preload="metadata" autoplay loop muted playsinline
+                  aria-label="Exemple de tick throw"></video>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="U">
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-ukemi">
               <dt class="element1">Ukemi</dt>
-              <dd class ="element2">Quand tu te relèves sans prendre aucun coups.</dd>
+              <dd class="element2">
+                <p>Se relever rapidement ou rouler sur le côté après une mise au sol, pour limiter la pression adverse.
+                </p>
+              </dd>
             </div>
-            <div class="boite-definition">
-              <dt class="element1">Ultimate</dt>
-              <dd class ="element2">Version hégémonique d'un personnage.</dd> <!--Ancrer les mots importants-->
-            </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-unblockable">
               <dt class="element1">Unblockable</dt>
-              <dd class ="element2">Coups impossible à bloquer.</dd>
+              <dd class="element2">
+                <p>Coup impossible à bloquer.</p>
+              </dd>
             </div>
           </dl>
 
           <dl class="boite-alphabet" id="W">
-            <div class="boite-definition">
-              <dt class="element1">Wake-up game</dt>
-              <dd class ="element2">Toutes les actions à faire quand l'adversaire est au sol. </dd>
-            </div>
-            <div class="boite-definition">
+            <div class="boite-definition" id="terme-whiff">
               <dt class="element1">Whiff</dt>
-              <dd class ="element2">Lancer un coup dans le vide.</dd> <!--Ancrer les mots importants-->
+              <dd class="element2">
+                <p>Coup qui rate sa cible et part dans le vide.</p>
+              </dd>
             </div>
           </dl>
-          
+
           <dl class="boite-alphabet" id="Z">
-            <div class="boite-definition">
-              <dt class="element1">Zero-to-death</dt>
-              <dd class ="element2">Tue un adversaire en ayant tout ses PV sans prendre aucun coups.</dd>
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Zoning</dt>
-              <dd class ="element2">Mettre une pression à d'attaques à distances.</dd> <!--Ancrer les mots importants-->
-            </div>
-            <div class="boite-definition">
-              <dt class="element1">Zoner</dt>
-              <dd class ="element2">Personnages très fort à distance, mettant une pression: utilisant le Zoning.</dd>
+            <div class="boite-definition" id="terme-zoneur">
+              <dt class="element1">Zoneur</dt>
+              <dd class="element2">
+                <p>Personnage qui mise sur les attaques à distance pour tenir l’adversaire éloigné et lui mettre la
+                  pression.</p>
+              </dd>
             </div>
           </dl>
-        </section>
-    </main>
-  </body>
+
+        </div>
+        <button class="fleche" id="next" aria-label="Mot suivant">&#8594;</button>
+      </div>
+      <p id="compteur"></p>
+    </section>
+  </main>
+  <footer class="pied">
+    <p>FG Wiki / Le wiki des jeux de combat</p>
+    <p>Fait pour la communauté +</p>
+  </footer>
+</body>
+
 </html>

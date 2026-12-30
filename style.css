@@ -1,33 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap');
+
+:root {
+  --fond: #0a0a0a;
+  --panneau: #171011;
+  --bordure: #3a1f24;
+  --rouge: #c62836;
+  --rouge-clair: #f0616b;
+  --texte: #f3f3ec;
+  --gris: #a3a3a3;
+  --marge: clamp(1.25rem, 8vw, 97px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+main { flex: 1; }
+a { text-decoration: none; color: inherit; }
+video { border-radius: 6px; }
+
 /*=============Nav bar=============*/
 .menu {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  padding: 1rem 2rem;
+  gap: 1rem;
+  padding: 1.25rem var(--marge);
 }
 
 .menu .menu_index {
-  font-family: 'Times New Roman', Times, serif;
-  font-style: italic;
-  font-size: small;
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--gris);
 }
 
 .menu .logo {
-  margin: 0;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  font-style: normal;
-  font-size: larger;
-  justify-content: start;
-  border-left: 4px solid red;
-  padding-left: 0.75rem;
+  margin-right: 0.25rem;
+  border-left: 10px solid var(--rouge);
+  padding-left: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-transform: none;
+  color: var(--texte);
 }
 
 .menu .objets {
   display: flex;
-  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.75rem;
   list-style: none;
   margin: 0;
   padding: 0;
+  font-size: 0.85rem;
 }
 .trois_traits
 {
@@ -108,29 +143,19 @@
   
 
 
+.menu .objets a { color: var(--gris); }
+.menu .objets a:hover,
+.menu .objets a[aria-current="page"] { color: var(--texte); }
+
 .menu .bouton {
   justify-self: end;
-  padding: 0.5rem 1rem;
-  border: 1px solid currentColor;
-  border-radius: 6px;
-  text-decoration: none;
-}
-
-
-/*=============Main architecture=============*/
-body {
-  background-color:#090C02;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding: 0.65rem 1rem;
+  border: 0;
+  background: var(--rouge);
   color: white;
-  margin:0;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-a {
-  text-decoration: none;
-  color: white;
+  font: 600 0.75rem 'Inter', Arial, sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
 }
 a:focus-visible 
 {
@@ -138,495 +163,404 @@ a:focus-visible
   outline-offset: 4px;
 }
 
+.menu .bouton::after { content: " ↗"; }
 
 /*=============Index=============*/
-main {
+.index_main {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-  gap: clamp(2rem,4vw,4rem);
-  align-items: start;
-
-  width: min(90%,1400px);
-  padding: 0;
-  margin: 5rem auto;
-  flex: 1;
-  
+  grid-template-columns: 1.2fr 1fr;
+  gap: 64px;
+  align-items: center;
+  padding: 0 var(--marge);
+  min-height: 70vh;
 }
 
-
-
-main article 
-{
-  background: #1a1214;
+main .index_article {
+  border: 1px solid var(--bordure);
+  background: var(--panneau);
   padding: 24px;
-}
-
-main article section:not(:last-child) 
-{
-  border-bottom: 1px solid #501a21;
-  padding-bottom: 15px;
-  margin-bottom: 15px;
-}
-
-.titre_article
-{
-  color: #BB2D0C;
-  margin: 0 0 25px 0;
-  border-bottom: 1px solid #501a21;
-  padding-bottom: 20px;
-}
-main article h2 a
-{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-main article h2 a::after
-{
-  content: "↗" ;
-  color: #FFFFFF;
-  font-size: 2rem;
-}
-
-main article p 
-{
-  color: rgba(176,176,176,0.7)
-}
-.main
-{
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  gap:15px;
-
-
-}
-
-.main, main article 
-{
-  min-width: 0;
-}
-.titre_main 
-{
-  font-size: clamp(2.5rem,5vw,6rem);
-  margin: 0;
-  color: #E4E4E4;
-  overflow-wrap: break-word;
-  line-height: 1.1;
-}
-.sous_titre_main
-{
-  font-size: clamp(1.05rem,1.5rem,3rem);
-  color: #BB2D0C;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 15px 0;
-}
-
-.sous_titre_main::before {
-    content: "";
-    width: 15px;
-    height: 15px;
-    background-color: darkred;
-    flex-shrink: 0;
-}
-
-.boutons
-{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-.btn1, .btn2
-{
-  display: inline-block;
-  width: fit-content;
-  background-color: red;
-  color: white;
-  padding: 15px 30px;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  text-align: center;
-}
-
-footer 
-{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid #501a21;
-  padding: 25px 40px;
-  width: 100%;
-  box-sizing: border-box;
-
-}
-
-footer p 
-{
-  margin: 0;
-}
-
-.footer_liens
-{
-  display: flex;
-  align-items: center;
-  gap: 40px;
-}
-.photo_fin
-{
-  display: flex;
-  flex-direction: column;
-  align-self: center;
-  align-items: center;
-  margin-top: 3rem;
-}
-.photo_fin .photos_createurs
-{
-  width: min(225px,70vw);
-  height: auto;
-  aspect-ratio: 1/1;
-
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid #000000;
-  box-sizing: border-box;
-}
-.photo_fin .texte_de_fin
-{
-  font-size: clamp(1.2rem,2vw,2rem);
-  text-align: center;
-  margin-top: 20px;
 }
 
 /*=============Glossaire=============*/
 .main-glossaire {
-  display: block;          /* annule la grille de l'index */
-  min-height: 0;
-  padding: 0 97px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-rows: auto auto;
+  align-content: center;
+  column-gap: 48px;
+  padding: 2rem var(--marge) 3rem;
 }
+
+.main-glossaire h1 {
+  grid-column: 1;
+  align-self: end;
+  margin: 0;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.main-glossaire h1::before {
+  content: "■  Le wiki de la fighting game community";
+  display: block;
+  margin-bottom: 1.25rem;
+  color: var(--rouge-clair);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.main-glossaire h1::after { content: "."; }
 
 .alphabet {
+  grid-column: 1;
+  align-self: start;
   display: flex;
-  justify-content: center;
-  gap: 2rem;
-  margin: 1.5rem 0 2.5rem;
-}
-
-.boite-alphabet {
-  padding: 10px;
-  display: none;
   flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 10px;
+  gap: 0.5rem;
+  margin-top: 2rem;
 }
 
-.boite-alphabet:target {
-  display: flex;
+.alphabet a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #2a2a2a;
+  background: #15181a;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
-.glossaire:not(:has(:target)) #A {
-  display: flex;
+.alphabet a:hover,
+.alphabet a:focus-visible {
+  background: var(--rouge);
+  border-color: var(--rouge);
 }
+
+/* Panneau de droite */
+.glossaire {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  border: 1px solid var(--bordure);
+  background: var(--panneau);
+  padding: 24px;
+}
+
+.carrousel {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.75rem;
+}
+
+.zone-boites {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+#prev { grid-column: 2; grid-row: 2; }
+#next { grid-column: 3; grid-row: 2; }
+
+.boite-alphabet { display: none; margin: 0; }
+.boite-alphabet:target { display: block; }
+.glossaire:not(:has(:target)) #A { display: block; }
 
 .boite-definition {
-  width: 285px;
-  box-sizing: border-box;
-  background-color: rgba(48, 31, 33, 0.5);
-  border: inset;
-  border-radius: 0.5rem;
-  border-color: #501a21;
-  padding: 10px;
-  display: flex;
+  display: none;
   flex-direction: column;
-  gap: 8px;
+  gap: 1rem;
+  min-height: 420px;
+  scroll-margin-top: 2rem;
 }
 
+.boite-definition.active { display: flex; }
+
 .element1 {
-  font-weight: bold;
-  font-size: larger;
-  text-align: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--bordure);
+  font-size: 1.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
 }
 
 .element2 {
   margin: 0;
-  justify-content: center;
-}
-
-
-/*=============A propos =============*/
-
-
-.main_a_propos
-{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
-}
-
-
-.menu_a_propos
-{
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 20px;
-  padding: 15px;
-  border-bottom: 1px solid #501a21;
-}
-
-.menu_a_propos a
-{
- color: #E4E4E4 ;
- padding: 10px 15px;
- border-radius: 6px;
-}
-
-.menu_a_propos a:hover 
-{
-  color: #BB2D0C;
-  background-color: #1a1214;
-}
-
-.main_a_propos .photo {
-  display: block;
-  max-width: 100%;
-  height: auto;
-
-  margin: 20px auto;
-
-  background-color: #1a1214;
-  border: 3px solid #501a21;
-
-  box-sizing: border-box;
-}
-
-.citation 
-{
-  display: grid;
-  grid-template-columns: 1fr 2fr 1fr;
-  align-items: center;
-  gap: 25px;
-  width: 100%;
-  margin-top:  30px;
-}
-
-.citation_Quentin, .citation_Tylian 
-{
-  background-color: #1a1214;
-  color: #B0B0B0;
-  font-style: italic;
+  color: var(--gris);
+  font-size: 1rem;
   line-height: 1.6;
-
-  padding: 20px;
-  margin: 0;
-
-  border-left: 3px solid #BB2D0C;
-  border-radius: 8px;
 }
 
-.citation .photo_Tylian_et_Quentin
-{
+.element2 p { margin: 0; }
+
+.boite-definition video,
+.boite-definition img {
   display: block;
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-  border-radius: 15px;
-  border: none;
-  margin: 0;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 35vh;
+  margin: 1rem auto 0;
 }
-#a_propos_principale 
-{
+
+.fleche {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--bordure);
+  background: transparent;
+  color: var(--texte);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.fleche:hover:not(:disabled) { background: var(--rouge); }
+.fleche:disabled { opacity: 0.3; cursor: default; }
+
+#compteur {
+  margin: -30px 0 0;
+  height: 16px;
+  width: fit-content;
+  color: var(--rouge-clair);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/*=============Footer=============*/
+.pied {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 15px;
-
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-top: 1px solid var(--bordure);
+  padding: 1.5rem var(--marge);
+  color: var(--gris);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
 }
 
-.photo_Tylian_et_Quentin
-{
+.pied p { margin: 0; }
+.pied p:last-child { color: var(--rouge-clair); }
+
+/*=============A propos photos=============*/
+.photo { width: 100%; height: auto; }
+#PhotoQuentin { width: 35%; height: auto; }
+#PhotoTylian { width: 50%; height: auto; }
+
+/*=============Petits écrans=============*/
+@media (max-width: 1000px) {
+  .menu,
+  .main-glossaire,
+  .index_main { grid-template-columns: minmax(0, 1fr); }
+
+  .menu .bouton { justify-self: start; }
+  .menu .objets { justify-content: flex-start; }
+
+  .glossaire {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 2rem;
+  }
+}
+
+/*=============Frame data=============*/
+.main-frames {
+  padding: 2rem var(--marge) 4rem;
+}
+
+.main-frames h1 {
+  margin: 1rem 0 2rem;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.main-frames h1::before {
+  content: "■  Le wiki de la fighting game community";
   display: block;
-  width: min(450px,90%);
-  height: 280px;
-  object-fit: cover;
-  border-radius: 15px;
-  border: none;
-  margin: 20px auto;
- 
+  margin-bottom: 1.25rem;
+  color: var(--rouge-clair);
+  font-size: 0.75rem;
+  letter-spacing: 0;
 }
 
-.cartes_createurs
-{
-  display: grid;
-  grid-template-columns: repeat(2,minmax(0, 1fr));
-  gap: 30px;
-  width: 100%;
+.main-frames h1::after { content: "."; }
+
+.main-frames section {
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--bordure);
+  background: var(--panneau);
+  padding: clamp(1.25rem, 3vw, 2rem);
 }
 
-#a_propos_Quentin ,
-#a_propos_Tylian
-{
-  background-color: #1a1214;
-  border: 1px solid #501a21;
-  border-radius: 15px;
-  padding: 25px;
-  text-align: center;
-  min-width: 0;
-} 
-
-
-
-#a_propos_Quentin h3,
-#a_propos_Tylian h3 
-{
-  color: #E4E4E4;
+.main-frames h2,
+.main-frames h3 {
   margin-top: 0;
+  font-weight: 800;
+  text-transform: uppercase;
 }
 
-.photo_Tylian, .photo_quentin
-{
+.main-frames p,
+.main-frames li {
+  color: var(--gris);
+  line-height: 1.6;
+}
+
+.main-frames strong { color: var(--texte); }
+.main-frames li::marker { color: var(--rouge-clair); font-weight: 800; }
+
+.main-frames video {
   display: block;
-  width: 150px;
-  height: 180px;
-  object-fit: cover;
-  border: none;
-  border-radius: 10px;
-  margin: 20px auto;
-  box-sizing: border-box;
-}
-#PhotoQuentin {
-  width: 35%;
-  height: auto;
+  width: 100%;
+  max-height: 60vh;
 }
 
-#PhotoTylian {
-  width: 50%;
-  height: auto;
+.main-frames section > video { max-width: 800px; margin: 1.5rem auto 0; }
+
+.main-frames article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 1.5rem 2rem;
+  align-items: center;
+  border-top: 1px solid var(--bordure);
+  padding: 2rem 0;
 }
 
-@media  screen and (max-width: 900px)
-{
-  main 
-  {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-    margin: 2rem auto;
-  }
+.main-frames article h3 { grid-column: 1 / -1; margin: 0; color: var(--rouge-clair); }
+.main-frames article p { margin: 0; }
+
+@media (max-width: 800px) {
+  .main-frames article { grid-template-columns: minmax(0, 1fr); }
 }
 
-@media screen and (max-width:768px) /* Permet d'agir sur un petit écran*/
-{
-  .trois_traits /* class qui agit sur le sous menu */
-  {
-    display: block;
-    cursor: pointer;
-    font-size: 2rem;
-    color: rgb(135, 4, 4);
-  }
-  .menu1 /* Class qui agit spécialement sur le menu de l'index */
-  {
-    position: relative;
-  
-  }
-  .Titre /* Class qui agit le titre de Menu  */
-  {
-    display: none; /* le cache quand l'écran est petit */
-  }
-
-  .sous_menu 
-  {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 180px;
-    z-index: 10;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
-    padding: 15px;
-    list-style: none;
-    background-color: #1a1214;
-
-    }
-   #menu-deroulant:checked ~ .sous_menu 
-  {
-    display: flex;
-    flex-direction: column;
-  }
-
-  footer 
-  {
-    flex-direction: column;
-    gap: 20px;
-    text-align: center;
-  }
-  .footer_liens
-  {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-  }
-
-  .menu 
-  {
-    grid-template-columns: 1fr auto auto;
-    gap: 15px;
-    padding: 1rem;
-
-  }
-  .menu .bouton 
-  {
-    white-space: nowrap;
-  }
-
-  .main-glossaire
-  {
-    padding: 0 15px;
-    
-  }
-  .alphabet 
-  {
-      flex-wrap: wrap;
-      gap: 10px;
-  }
-  .boite-definition 
-  {
-    width: 100%;
-    max-width: 285px;
-  }
-
+/*=============Guide débutant=============*/
+.main_guide {
+  width: 100%;
+  padding: 2rem var(--marge) 4rem;
+  counter-reset: partie;
 }
 
-@media screen and (max-width:480px)
-{
-  .boutons 
-  {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-
-  }
-  .btn1, .btn2 
-  {
-    width: 100%;
-    box-sizing:   border-box;
-  }
+.main_guide h1 {
+  margin: 1rem 0 2rem;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
 }
 
-@media (prefers-reduced-motion: no-preference)
-{
-  html 
-  {
-    scroll-behavior: smooth;
-  }
+.main_guide h1::before {
+  content: "■  Le wiki de la fighting game community";
+  display: block;
+  margin-bottom: 1.25rem;
+  color: var(--rouge-clair);
+  font-size: 0.75rem;
+  letter-spacing: 0;
 }
+
+.main_guide h1::after { content: "."; }
+
+.main_guide > section {
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--bordure);
+  background: var(--panneau);
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.main_guide h2,
+.main_guide h3 {
+  margin-top: 0;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.main_guide h2::before {
+  counter-increment: partie;
+  content: counter(partie, decimal-leading-zero);
+  margin-right: 0.75rem;
+  color: var(--rouge-clair);
+  font-size: 0.8rem;
+}
+
+.main_guide h3 {
+  margin-top: 1.75rem;
+  font-size: 1rem;
+}
+
+.main_guide p,
+.main_guide li,
+.main_guide dd {
+  color: var(--gris);
+  line-height: 1.6;
+}
+
+.main_guide strong { color: var(--texte); }
+.main_guide a { color: var(--rouge-clair); text-decoration: underline; }
+
+.main_guide article {
+  border-top: 1px solid var(--bordure);
+  padding-top: 0.5rem;
+}
+
+.main_guide article h3 { margin-top: 1rem; }
+
+.main_guide pre,
+.main_guide code,
+.main_guide kbd {
+  border: 1px solid var(--bordure);
+  background: var(--fond);
+  font-family: Consolas, monospace;
+}
+
+.main_guide kbd,
+.main_guide code { padding: 0.1rem 0.35rem; overflow-wrap: anywhere; }
+.main_guide pre { width: fit-content; max-width: 100%; overflow-x: auto; padding: 0 1.5rem; line-height: 1.8; }
+
+.main_guide dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.5rem 1.5rem;
+}
+
+.main_guide dt { color: var(--rouge-clair); font-weight: 800; }
+.main_guide dd { margin: 0; }
+
+.main_guide .forces,
+.main_guide .faiblesse {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.main_guide .forces li,
+.main_guide .faiblesse li {
+  border: 1px solid var(--bordure);
+  border-top: 3px solid #3f9d63;
+  background: var(--fond);
+  padding: 1rem;
+}
+
+.main_guide .faiblesse li { border-top-color: var(--rouge); }
+
+/* Sections repliables du guide */
+.main_guide summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.main_guide summary::-webkit-details-marker { display: none; }
+.main_guide summary h2 { margin: 0; }
+.main_guide summary::after { content: "+"; color: var(--rouge-clair); font-size: 1.75rem; }
+.main_guide details[open] > summary::after { content: "−"; }
+.main_guide details[open] > summary { margin-bottom: 1.5rem; }
+.main_guide summary:hover h2 { color: var(--rouge-clair); }

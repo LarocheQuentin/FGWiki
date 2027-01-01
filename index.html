@@ -16,9 +16,9 @@
           <li class = "menu1">
             <input type="checkbox" id = "menu-deroulant">
             <label for="menu-deroulant" class="trois_traits">
-            ☰<span class="sr-only">Afficher le menu</span>
+            ☰<span class="sr-only">Ouvrir ou fermer le menu</span>
           </label>
-            <a class =" Titre" href="index.html">Menu</a>
+            <a class ="Titre" href="index.html">Accueil</a>
             
             <ul class = "sous_menu">
               <li><a href="glossaire.html">Glossaire</a></li>
@@ -30,25 +30,32 @@
             </ul>
           </li>
         </ul>
-        <a href="Langues/" class="bouton">Langues</a>
+        <details class="langues">
+          <summary class="bouton">Langues</summary>
+          <ul class="menu_langues">
+          <li> <a href="Langues/anglais/index.html" lang="en"> GB Anglais</a></li>
+          <li> <a href="Langues/espanol/index.html" lang="es">GB Espagnol</a></li>
+          <li> <a href="index.html" lang="es">GB Français</a></li>
+          </ul>
+          </details>
       </nav>
     </header>
 
     <main class="index_main">
-      <section class="main">
+      <div class="main">
         
-        <p class = "sous_titre_main">Rejoins le wiki du Fithing Game Community</p>
+        <p class = "sous_titre_main">Rejoins le wiki de la Fighthing Game Community</p>
         <h1 class = "titre_main">Deviens plus fort !</h1>
-        <p class = "texte_du_main">Apprends le lexique, Comprends les Frames Datas, et Retrouve les tournois majeurs des Fithing Games</p>
+        <p class = "texte_du_main">Apprends le lexique, comprends les Frames Datas, et retrouve les tournois majeurs des Fighthing Games</p>
         <div class= "boutons">
           <a href="guide-debutant.html" class="btn1">Utilise le guide pour débutant</a>
           <a href="evenement.html" class="btn2">Evenement majeures</a>
         </div>
         <section class="photo_fin">
-          <img src="img/index1.png" alt="Photo des créateurs du site " class="photos_createurs">
+          <img src="img/index1.png" alt="Photo des créateurs de FGWiki " class="photos_createurs">
           <p class="texte_de_fin">Bonne lecture à Vous !!!</p>
         </section>
-      </section>
+      </div>
 
       <article class="index_article">
       <section class="Glossaire">
@@ -88,7 +95,7 @@
 
       <nav class  ="footer_liens">
         <a href="a-propos.html">A Propos</a>
-        <a href="mention-legale.html">Mentions légales</a>
+        <a href="index.html">Accueil</a>
       </nav>
     </footer>
   </body>

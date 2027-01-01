@@ -537,6 +537,30 @@ footer p
 .pied p { margin: 0; }
 .pied p:last-child { color: var(--rouge-clair); }
 
+.pied a 
+{
+  color: var(gra);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+}
+.pied a::after
+{
+  content: " ↑";
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.pied a:hover
+{
+  color: #BB2D0C
+}
+
+.pied a:hover::after
+{
+  opacity: 1;
+}
+
 /*=============A propos=============*/
 .main_a_propos
 {
@@ -1216,19 +1240,6 @@ footer p
    #menu-deroulant:checked ~ .sous_menu 
   {
     display: flex;
-  }
-
-  footer 
-  {
-    flex-direction: column;
-    gap: 20px;
-    text-align: center;
-  }
-  .footer_liens
-  {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
   }
 
 

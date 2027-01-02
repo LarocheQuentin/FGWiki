@@ -9,38 +9,210 @@
   </head>
   
   <body>
-    <header>
+       <header>
       <nav class="menu">
         <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
         <ul class="objets">
-          <li><a href="index.html">Menu</a></li>
-          <li><a href="glossaire.html">Glossaire</a></li>
-          <li><a href="framedata.html">Frame Data</a></li>
-          <li><a href="evenement.html">Evenements</a></li>
-          <li><a href="guide-debutant.html">Guide débutant</a></li>
-          <li><a href="a-propos.html">A propos</a></li>
-          <li><a href="mention-legale.html">Mentions légales</a></li>
+          <li class = "menu1">
+            <input type="checkbox" id = "menu-deroulant">
+            <label for="menu-deroulant" class="trois_traits">
+            ☰<span class="sr-only">Ouvrir ou fermer le menu</span>
+          </label>
+            <a class ="Titre" href="index.html">Accueil</a>
+            
+            <ul class = "sous_menu">
+              <li><a href="glossaire.html">Glossaire</a></li>
+              <li><a href="framedata.html">Frame Data</a></li>
+              <li><a href="evenement.html">Evenement</a></li>
+              <li><a href="guide-debutant.html">Guide débutant</a></li>
+              <li><a href="a-propos.html">A propos</a></li>
+              <li><a href="mention-legale.html">Mentions légales</a></li>
+            </ul>
+          </li>
         </ul>
-        <a href="#" class="bouton">Rechercher</a>
+        <details class="langues">
+          <summary class="bouton">Langues</summary>
+          <ul class="menu_langues">
+          <li> <a href="Langues/english/index.html" lang="en"> GB Anglais</a></li>
+          <li> <a href="Langues/espanol/" lang="es">GB Espagnol</a></li>
+          </ul>
+          </details>
       </nav>
-    </header>
+    </header> 
 
-    <main>
+    <main class="main_a_propos">
       <h1>A propos</h1>
+      <nav class="menu_a_propos" aria-label="Navigatiion dans la page A propos">
+          <a href="#a_propos_principale"> Qui sommes nous ?</a>
+          <a href="#a_propos_Quentin"> Quentin</a>
+          <a href="#a_propos_Tylian"> Tylian </a>
+          <a href="#a_propos_PK"> Notre Projet</a>
+          <a href="#Nous_contacter"> Nous contacter</a>
 
-      <section id="a-propos-principal">
-        <h2>Quentin et Tylian</h2>
-        <img class="photo" src="img/apropos.jpg" alt="Quentin et Tylian">
+      </nav>
+      <section id="a_propos_principale">
+        <h2>Qui sommes nous ?</h2>
+        <h3>Deux étudiants passionées par l'informatique</h3>
+        <p class="introduction">Les créateurs de ce site étudient les domaines de l'informatique à Coda.
+          C'est une école qui vient d'ouvrir sur Avignon en France.
+          C'est Quentin qui a fait découvrir à Tylian les jeux de combats tel que Street Fighter.
+          Lui qui ni connaissait rien à alors commencé à apprendre les termes techniques de cet univers.
+          C'est pourquoi ils ont voulu vous transmettre cette même flamme qui les animent, en créant un site où tous peuvent venir chercher et découvrir la sagesse.</p>
+        <section class="citation">
+          <p class="citation_Quentin">"Comprendre le jeu c'est déjà commencer à le maitriser"</p>
+          <img class="photo_Tylian_et_Quentin" src="img/apropos.jpg" alt="Tylian et Quentin">
+          
+          
+          <p class="citation_Tylian">"Chaque défaite est un pas vers la victoire"</p>
+          
+        </section>
         <h3>deux sacré loustiques !</h3>
+        <p> Voici Quentin sur votre gauche et Tylian sur votre droite</p>
       </section>
 
-      <section id="a-propos-secondaire">
-        <h2>Laroche Quentin</h2>
-        <img class="photo" id="PhotoQuentin" src="img/apropos2.jpg" alt="Quentin">
+
+      <section class="cartes_createurs" aria-label="Presentation des createurs">
+        
+        <section id="a_propos_Quentin">
+          <h2>Laroche Quentin</h2>
+          <img class="photo_quentin" src="img/apropos_Quentin.JPG" alt="Quentin">
+          <p> Quentin, 26 ans, désire vivre au Japon.
+            Il est revenu en France car son visa a expiré.
+            Celui-ci a alors été admis à Coda, pour découvrir les différents domaines de l'informatique.
+            Il s'est dirigé dans l'informatique car selon lui, ce sera le métier le plus recruté.
+            En première année, il a effectué plusieurs Journées Portes Ouvertes de l'école.
+
+            Bien sur, il est amoureux des fithings games et maintient un bon niveau.
+            Il est aller à différents tournois de jeux vidéos.
+            Voici son palmarès:
+
+            Enfin il aimerait se diriger dans les systèmes et réseaux pour ensuite se spécialiser dans la cybersécurité.
+            Finalement son but est de repartir vivre au Japon, et devenir un vrai citoyen Japonais.
+          </p>
+          
+        </section>
+      
+
+        <section id="a_propos_Tylian">
+          <h2>Guillemot Tylian</h2>
+          <img class="photo_Tylian" src="img/apropos_Tylian.JPG" alt="Tylian">
+          <p> Tylian, 18 ans, sort du lycée de Saint Jacque de Compostelle à Dax.
+            Il a parcouru un peu toute la France quand il était plus jeune en quête d'une région plaisante.
+            Maintenant majeure, il a décidé de s'installer à Avignon, pour vivre ses propres aventures.
+            Inspiré par son père, celui-ci finit par aimer l'informatique.
+            Il s'inscrit alors à Coda et rencontre la promo de 2026.
+            Celui-ci est attiré par les sytèmes et réseaux, puis selon ses afiliations se dirigera vers la cybersécurité.
+            Pasionné des jeux vidéos, il rencontre Quentin qui lui fait découvrir les jeux de combats.
+            C'est alors que Tylian s'éprends de ce type de jeux.
+            Depuis tous les midis à l'école, c'est tournois.
+            Plutôt curieux, il demande alors à Quentin de lui expliquer les termes techniques.
+            </p>
+
+
+        </section>
+        </section>
+
+        <section id="raisons" class="raisons">
+          <h2>Pourquoi avons nous creer ce site</h2>
+          <div class="cartes">
+          <article>
+          <h3>Partager et regrouper tout un savoir</h3>
+          <p>Rendre les termes et les mécaniques des jeux de comabts plus facile à comprendre</p>
+          </article>
+
+          <article>
+          <h3>Aider les débutants</h3>
+          <p>Accompagner les nouveaux joueurs pour les aider à progresser</p>
+          </article>
+
+          <article>
+          <h3>Faire vivre la communauté</h3>
+          <p>Mettre en avant les jeux de combats et leurs évenements</p>
+          </article>
+        
+        </div>
       </section>
 
-      <section id="a-propos-tertiare">
-        <h2>Guillemot Tylian</h2>
-        <img class="photo" id="PhotoTylian" src="img/photoTylian.png" alt="Tylian">
-      </section>
+
+      <section id="Nous_contacter" class="Formulaire">
+        <h2>Comment nous contacter</h2>
+
+    
+        <form action="mailto::quentin.laroche@coda-student.school" method="post" enctype="text/plain">
+
+          <!-- <fieldset> regroupe des champs liés ; <legend> donne le nom du groupe -->
+          <fieldset>
+            <legend>Vos coordonnées</legend>
+
+            <p>
+              <!-- Le "for" du label correspond à l'"id" du champ -->
+              <label for="nom">Nom et prénom</label>
+              <input type="text" id="nom" name="nom" required>
+            </p>
+
+            <p>
+              <label for="email">Adresse e-mail</label>
+              <input type="email" id="email" name="email"
+                     placeholder="prenom.nom@exemple.fr" required>
+            </p>
+
+            <p>
+              <label for="entreprise">Entreprise (facultatif)</label>
+              <input type="text" id="entreprise" name="entreprise">
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Votre message</legend>
+
+            <p>
+              <label for="motif">Motif</label>
+              <select id="motif" name="motif" required>
+                <option value="">-- Choisissez un motif --</option>
+                <option value="stage">Proposition de stage gaming</option>
+                <option value="Tournois">Tournois</option>
+                <option value="Questions">Question sur un projet</option>
+                <option value="Collaboration">Demande de Collaboration</option>
+                <option value="autre">Autre</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </p>
+          </fieldset>
+
+          <p>
+            <input type="checkbox" id="consentement" name="consentement" required>
+            <label for="consentement">
+              J'accepte que mes informations soient utilisées pour me recontacter.
+            </label>
+          </p>
+
+          <p>
+            <button type="submit">Envoyer</button>
+          </p>
+
+        </form>
+      </section >
+      <br>
+      <br>
+      <section class="Tableau">
+      
+    </section>
+
     </main>
+    <footer class="pied">
+      <p>FG Wiki / Le wiki des jeux de combat</p>
+      <p>Fait pour la Communauté +</p>
+        <nav class ="footer_liens">
+        
+        <a href="index.html">Accueil</a>
+      </nav>
+
+      <p>© 2026 FGWiki - Tylian &amp; Quentin - Tous droits réservés</p>
+    </footer>
+  </body>
+
+</html>

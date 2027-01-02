@@ -1256,10 +1256,7 @@ footer p
     position: relative;
   
   }
-  .Titre /* Class qui agit le titre de Menu  */
-  {
-    display: none; /* le cache quand l'écran est petit */
-  }
+  
 
   .sous_menu 
   {

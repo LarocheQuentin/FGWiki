@@ -1,309 +1,415 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Guide débutant | FG Wiki</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
 
-  <body>
-        <header>
-      <nav class="menu">
-        <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
-        <ul class="objets">
-          <li class = "menu1">
-            <input type="checkbox" id = "menu-deroulant">
-            <label for="menu-deroulant" class="trois_traits">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide débutant | FG Wiki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="menu">
+      <p class="menu_index"><span class="logo"><a href="index.html">FG Wiki</a></span> / wiki</p>
+      <ul class="objets">
+        <li class="menu1">
+          <input type="checkbox" id="menu-deroulant">
+          <label for="menu-deroulant" class="trois_traits">
             ☰<span class="sr-only">Ouvrir ou fermer le menu</span>
           </label>
-            
-            
-            <ul class = "sous_menu">
-              <li><a  href="index.html">Accueil</a></li>
-              <li><a href="glossaire.html">Glossaire</a></li>
-              <li><a href="framedata.html">Frame Data</a></li>
-              <li><a href="evenement.html">Evenement</a></li>
-              <li><a href="guide-debutant.html">Guide débutant</a></li>
-              <li><a href="a-propos.html">A propos</a></li>
-              <li><a href="mention-legale.html">Mentions légales</a></li>
-            </ul>
-          </li>
-        </ul>
-        <details class="langues">
-          <summary class="bouton">Langues</summary>
-          <ul class="menu_langues">
+
+
+          <ul class="sous_menu">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="glossaire.html">Glossaire</a></li>
+            <li><a href="framedata.html">Frame Data</a></li>
+            <li><a href="evenement.html">Evenement</a></li>
+            <li><a href="guide-debutant.html">Guide débutant</a></li>
+            <li><a href="a-propos.html">A propos</a></li>
+            <li><a href="mention-legale.html">Mentions légales</a></li>
+          </ul>
+        </li>
+      </ul>
+      <details class="langues">
+        <summary class="bouton">Langues</summary>
+        <ul class="menu_langues">
           <li> <a href="Langues/anglais/guide-debutant.html" lang="en"> Anglais</a></li>
           <li> <a href="guide-debutant.html" lang="fr">Français</a></li>
-          </ul>
-          </details>
-      </nav>
-    </header>
+        </ul>
+      </details>
+    </nav>
+  </header>
 
-<main class="main_guide">
-  <p class = "sous_titre_main">Le wiki des Fighting Games</p>
-  <h1>Guide du débutant</h1>
+  <main class="main_guide">
+    <p class="sous_titre_main">Le wiki des Fighting Games</p>
+    <h1>Guide du débutant</h1>
 
-  <section>
-    <details>
-    <summary><h2>Introduction</h2></summary>
-    <p>Débuter un jeu de combat peut être frustrant. Cette page t’indique par où commencer.</p>
-    <p>Le but est de bien démarrer avec un jeu et un personnage, en trouvant pour chaque situation un ou quelques coups utiles. Il existe des options bien plus optimisées sur chaque personnage, mais ce guide s’adresse aux débutants : il propose des options simples et viables pour bien commencer. En jouant, tu découvriras le reste, ainsi que d’autres mécaniques qui ne sont pas abordées ici.</p>
-    </details>
-  </section>
+    <section>
+      <details>
+        <summary>
+          <h2>Introduction</h2>
+        </summary>
+        <p>Débuter un jeu de combat peut être frustrant. Cette page t’indique par où commencer.</p>
+        <p>Le but est de bien démarrer avec un jeu et un personnage, en trouvant pour chaque situation un ou quelques
+          coups utiles. Il existe des options bien plus optimisées sur chaque personnage, mais ce guide s’adresse aux
+          débutants : il propose des options simples et viables pour bien commencer. En jouant, tu découvriras le reste,
+          ainsi que d’autres mécaniques qui ne sont pas abordées ici.</p>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>La notation des inputs</h2></summary>
-    <p>Avant toute chose, il faut connaître la notation commune à de nombreux jeux de combat. Elle varie un peu d’un jeu à l’autre, mais reste compréhensible si l’on connaît sa base : le pavé numérique.</p>
-    <p>Chaque chiffre correspond à une direction, pour un personnage tourné vers la droite (côté J1). S’il regarde à gauche, on inverse.</p>
+    <section>
+      <details>
+        <summary>
+          <h2>La notation des inputs</h2>
+        </summary>
+        <p>Avant toute chose, il faut connaître la notation commune à de nombreux jeux de combat. Elle varie un peu d’un
+          jeu à l’autre, mais reste compréhensible si l’on connaît sa base : le pavé numérique.</p>
+        <p>Chaque chiffre correspond à une direction, pour un personnage tourné vers la droite (côté J1). S’il regarde à
+          gauche, on inverse.</p>
 
-<figure>
-    <figcaption>Correspondance entre le pavé numérique et les directions</figcaption>
-    <pre>
+        <figure>
+          <figcaption>Correspondance entre le pavé numérique et les directions</figcaption>
+          <pre>
 7 8 9     ↖ ↑ ↗
 4 5 6     ← • →
 1 2 3     ↙ ↓ ↘
 </pre>
-</figure>
+        </figure>
 
-    <p>Le <kbd>5</kbd> est la position neutre, le <kbd>6</kbd> signifie avant et le <kbd>4</kbd> arrière. On ajoute le bouton après la direction : <kbd>2A</kbd> est un A accroupi, <kbd>5B</kbd> un B debout et <kbd>j.C</kbd> un C en saut.</p>
-    <p>Le nom des boutons change selon le jeu : L, M, H, U dans Granblue Fantasy Versus: Rising ; A, B, C dans Melty Blood ; P, K, S, H, D dans Guilty Gear.</p>
-    <p>Les manipulations s’écrivent comme une suite de chiffres : <kbd>236</kbd> est un quart de cercle avant, <kbd>214</kbd> un quart de cercle arrière et <kbd>623</kbd> le mouvement du shoryuken.</p>
-    <p>Un combo ressemble à ceci : <code>2A &gt; 5C &gt; 236A &gt; jC &gt; 2C &gt; 236B &gt; 421A &gt; 66C &gt; j236A &gt; j6B &gt; j214A &gt; 66C</code></p>
-    <p>Pour les attaques sautées, on utilise rarement le 8 : on préfère « j » pour <em>jump</em>. Attention à ne pas confondre <kbd>jc</kbd> (<em>jump cancel</em>) et <kbd>j.C</kbd> (C en saut).</p>
+        <p>Le <kbd>5</kbd> est la position neutre, le <kbd>6</kbd> signifie avant et le <kbd>4</kbd> arrière. On ajoute
+          le bouton après la direction : <kbd>2A</kbd> est un A accroupi, <kbd>5B</kbd> un B debout et <kbd>j.C</kbd> un
+          C en saut.</p>
+        <p>Le nom des boutons change selon le jeu : L, M, H, U dans Granblue Fantasy Versus: Rising ; A, B, C dans Melty
+          Blood ; P, K, S, H, D dans Guilty Gear.</p>
+        <p>Les manipulations s’écrivent comme une suite de chiffres : <kbd>236</kbd> est un quart de cercle avant,
+          <kbd>214</kbd> un quart de cercle arrière et <kbd>623</kbd> le mouvement du shoryuken.</p>
+        <p>Un combo ressemble à ceci :
+          <code>2A &gt; 5C &gt; 236A &gt; jC &gt; 2C &gt; 236B &gt; 421A &gt; 66C &gt; j236A &gt; j6B &gt; j214A &gt; 66C</code>
+        </p>
+        <p>Pour les attaques sautées, on utilise rarement le 8 : on préfère « j » pour <em>jump</em>. Attention à ne pas
+          confondre <kbd>jc</kbd> (<em>jump cancel</em>) et <kbd>j.C</kbd> (C en saut).</p>
 
-    <h3>Les symboles courants</h3>
-    <dl>
-      <dt>~</dt>
-      <dd>Enchaîner le coup spécial précédent avec sa suite (ou <em>kara cancel</em>).</dd>
-      <dt>/</dt>
-      <dd>Choisir entre ces boutons (ex. : A/B).</dd>
-      <dt>X</dt>
-      <dd>N’importe quel bouton.</dd>
-      <dt>[X]</dt>
-      <dd>Maintenir le bouton.</dd>
-      <dt>]X[</dt>
-      <dd>Relâcher le bouton.</dd>
-      <dt>(N)</dt>
-      <dd>Toucher N fois, ou infliger N coups.</dd>
-      <dt>dl. ou delay</dt>
-      <dd>Marquer une petite pause avant l’attaque.</dd>
-      <dt>whiff</dt>
-      <dd>Faire volontairement rater le coup.</dd>
-      <dt>c. et f.</dt>
-      <dd>Attaque proche (<em>close</em>) ou éloignée (<em>far</em>) de l’adversaire.</dd>
-      <dt>jc</dt>
-      <dd><em>Jump cancel</em>.</dd>
-      <dt>hjc</dt>
-      <dd><em>High jump cancel</em>.</dd>
-      <dt>dc et adc</dt>
-      <dd><em>Dash cancel</em> et <em>air dash cancel</em>.</dd>
-      <dt>IAD</dt>
-      <dd><em>Instant air dash</em>.</dd>
-      <dt>CH</dt>
-      <dd><em>Counter hit</em>.</dd>
-    </dl>
-    </details>
-  </section>
+        <h3>Les symboles courants</h3>
+        <dl>
+          <dt>~</dt>
+          <dd>Enchaîner le coup spécial précédent avec sa suite (ou <em>kara cancel</em>).</dd>
+          <dt>/</dt>
+          <dd>Choisir entre ces boutons (ex. : A/B).</dd>
+          <dt>X</dt>
+          <dd>N’importe quel bouton.</dd>
+          <dt>[X]</dt>
+          <dd>Maintenir le bouton.</dd>
+          <dt>]X[</dt>
+          <dd>Relâcher le bouton.</dd>
+          <dt>(N)</dt>
+          <dd>Toucher N fois, ou infliger N coups.</dd>
+          <dt>dl. ou delay</dt>
+          <dd>Marquer une petite pause avant l’attaque.</dd>
+          <dt>whiff</dt>
+          <dd>Faire volontairement rater le coup.</dd>
+          <dt>c. et f.</dt>
+          <dd>Attaque proche (<em>close</em>) ou éloignée (<em>far</em>) de l’adversaire.</dd>
+          <dt>jc</dt>
+          <dd><em>Jump cancel</em>.</dd>
+          <dt>hjc</dt>
+          <dd><em>High jump cancel</em>.</dd>
+          <dt>dc et adc</dt>
+          <dd><em>Dash cancel</em> et <em>air dash cancel</em>.</dd>
+          <dt>IAD</dt>
+          <dd><em>Instant air dash</em>.</dd>
+          <dt>CH</dt>
+          <dd><em>Counter hit</em>.</dd>
+        </dl>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>Choisir son jeu</h2></summary>
-    <p>Le plus important est que le jeu te plaise au premier regard. Il existe toutefois deux grandes familles.</p>
+    <section>
+      <details>
+        <summary>
+          <h2>Choisir son jeu</h2>
+        </summary>
+        <p>Le plus important est que le jeu te plaise au premier regard. Il existe toutefois deux grandes familles.</p>
 
-    <article>
-      <h3>Les jeux axés sur le neutral</h3>
-      <p>Ils reposent sur les footsies : les joueurs s’observent beaucoup sans forcément se toucher. Le rythme paraît assez lent et très ancré au sol. On y trouve surtout des jeux anciens, comme les premiers Street Fighter et les jeux de leur génération.</p>
-      <p>À savoir : Street Fighter 6 a popularisé une mécanique qui favorise le <em>neutral skip</em>, et les jeux récents s’en inspirent fortement.</p>
-    </article>
+        <article>
+          <h3>Les jeux axés sur le neutral</h3>
+          <p>Ils reposent sur les footsies : les joueurs s’observent beaucoup sans forcément se toucher. Le rythme
+            paraît assez lent et très ancré au sol. On y trouve surtout des jeux anciens, comme les premiers Street
+            Fighter et les jeux de leur génération.</p>
+          <p>À savoir : Street Fighter 6 a popularisé une mécanique qui favorise le <em>neutral skip</em>, et les jeux
+            récents s’en inspirent fortement.</p>
+        </article>
 
-    <article>
-      <h3>Les air dashers</h3>
-      <p>Ils se caractérisent par un rythme rapide, une grande mobilité aérienne (air dash, double saut), de longs combos et une pression très agressive. On retrouve dans cette famille Melty Blood, Guilty Gear, BlazBlue et Under Night In-Birth.</p>
-    </article>
-    </details>
-  </section>
+        <article>
+          <h3>Les air dashers</h3>
+          <p>Ils se caractérisent par un rythme rapide, une grande mobilité aérienne (air dash, double saut), de longs
+            combos et une pression très agressive. On retrouve dans cette famille Melty Blood, Guilty Gear, BlazBlue et
+            Under Night In-Birth.</p>
+        </article>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>Choisir son personnage</h2></summary>
-    <p>Pour choisir ton personnage, commence par connaître les différents archétypes.</p>
+    <section>
+      <details>
+        <summary>
+          <h2>Choisir son personnage</h2>
+        </summary>
+        <p>Pour choisir ton personnage, commence par connaître les différents archétypes.</p>
 
-    <article>
-      <h3>Les shotos</h3>
-      <p>Bâti sur le modèle de Ryu et Ken dans Street Fighter, le shoto dispose de trois outils typiques : une boule de feu pour contrôler la distance, un anti-aérien (le shoryuken, ou un coup équivalent appelé DP, pour « Dragon Punch ») et un coup qui avance. Le nom vient du karaté Shotokan.</p>
-      <p>Polyvalent et à l’aise à toutes les distances, c’est souvent un bon choix pour apprendre les fondamentaux.</p>
-    </article>
+        <article>
+          <h3>Les shotos</h3>
+          <p>Bâti sur le modèle de Ryu et Ken dans Street Fighter, le shoto dispose de trois outils typiques : une boule
+            de feu pour contrôler la distance, un anti-aérien (le shoryuken, ou un coup équivalent appelé DP, pour «
+            Dragon Punch ») et un coup qui avance. Le nom vient du karaté Shotokan.</p>
+          <p>Polyvalent et à l’aise à toutes les distances, c’est souvent un bon choix pour apprendre les fondamentaux.
+          </p>
+        </article>
 
-    <article>
-      <h3>Les rushdown</h3>
-      <p>Le rushdown veut rester collé à l’adversaire. Il approche vite grâce à ses dashs ou à des coups qui avancent, puis met la pression avec des coups safe en garde, des frame traps et des mix-ups (low, overhead, chope) jusqu’à trouver l’ouverture. Une mise au sol lui permet de relancer l’offensive.</p>
-      <p>En contrepartie, il a souvent peu de portée, parfois peu de points de vie, et peut peiner à approcher un zoneur. Cammy et Millia en sont de bons exemples.</p>
-    </article>
+        <article>
+          <h3>Les rushdown</h3>
+          <p>Le rushdown veut rester collé à l’adversaire. Il approche vite grâce à ses dashs ou à des coups qui
+            avancent, puis met la pression avec des coups safe en garde, des frame traps et des mix-ups (low, overhead,
+            chope) jusqu’à trouver l’ouverture. Une mise au sol lui permet de relancer l’offensive.</p>
+          <p>En contrepartie, il a souvent peu de portée, parfois peu de points de vie, et peut peiner à approcher un
+            zoneur. Cammy et Millia en sont de bons exemples.</p>
+        </article>
 
-    <article>
-      <h3>Les zoneurs</h3>
-      <p>Le zoneur garde l’adversaire loin de lui avec des projectiles et de longs coups, puis punit les tentatives d’approche, notamment les sauts avec ses anti-airs. Il grignote la vie et la patience de l’autre, qui finit souvent par commettre une erreur.</p>
-      <p>En contrepartie, il souffre généralement au contact, avec peu d’options pour se dégager et parfois peu de points de vie. Il demande une bonne gestion de la distance et du timing. Hilda dans Under Night In-Birth et Axl dans Guilty Gear en sont de bons exemples.</p>
-    </article>
+        <article>
+          <h3>Les zoneurs</h3>
+          <p>Le zoneur garde l’adversaire loin de lui avec des projectiles et de longs coups, puis punit les tentatives
+            d’approche, notamment les sauts avec ses anti-airs. Il grignote la vie et la patience de l’autre, qui finit
+            souvent par commettre une erreur.</p>
+          <p>En contrepartie, il souffre généralement au contact, avec peu d’options pour se dégager et parfois peu de
+            points de vie. Il demande une bonne gestion de la distance et du timing. Hilda dans Under Night In-Birth et
+            Axl dans Guilty Gear en sont de bons exemples.</p>
+        </article>
 
-    <article>
-      <h3>Les grapplers</h3>
-      <p>Le grappler mise sur ses chopes, en particulier les chopes spéciales, qui font d’énormes dégâts et ne peuvent pas être bloquées. Au contact, il force l’adversaire à deviner : rester en garde et se faire attraper, ou bouger et se faire toucher. Quelques bonnes devinettes suffisent souvent à gagner le round.</p>
-      <p>En contrepartie, il est généralement lent et grand, et peine à approcher, surtout face à un zoneur. Il demande de la patience. Zangief dans Street Fighter et Potemkin dans Guilty Gear en sont de bons exemples.</p>
-    </article>
+        <article>
+          <h3>Les grapplers</h3>
+          <p>Le grappler mise sur ses chopes, en particulier les chopes spéciales, qui font d’énormes dégâts et ne
+            peuvent pas être bloquées. Au contact, il force l’adversaire à deviner : rester en garde et se faire
+            attraper, ou bouger et se faire toucher. Quelques bonnes devinettes suffisent souvent à gagner le round.</p>
+          <p>En contrepartie, il est généralement lent et grand, et peine à approcher, surtout face à un zoneur. Il
+            demande de la patience. Zangief dans Street Fighter et Potemkin dans Guilty Gear en sont de bons exemples.
+          </p>
+        </article>
 
-    <article>
-      <h3>Les puppet masters</h3>
-      <p>Il contrôle deux entités : lui-même et un partenaire (marionnette, ombre, créature). En alternant ou en combinant leurs attaques, il crée une pression très difficile à lire, avec des mix-ups des deux côtés et des combos impossibles seul.</p>
-      <p>En contrepartie, c’est l’un des archétypes les plus exigeants, car il faut gérer deux positions et parfois des commandes séparées. Il est souvent faible sans son partenaire, qu’on peut frapper pour le neutraliser un moment. Zato-1 dans Guilty Gear et Carl Clover dans BlazBlue en sont de bons exemples.</p>
-    </article>
+        <article>
+          <h3>Les puppet masters</h3>
+          <p>Il contrôle deux entités : lui-même et un partenaire (marionnette, ombre, créature). En alternant ou en
+            combinant leurs attaques, il crée une pression très difficile à lire, avec des mix-ups des deux côtés et des
+            combos impossibles seul.</p>
+          <p>En contrepartie, c’est l’un des archétypes les plus exigeants, car il faut gérer deux positions et parfois
+            des commandes séparées. Il est souvent faible sans son partenaire, qu’on peut frapper pour le neutraliser un
+            moment. Zato-1 dans Guilty Gear et Carl Clover dans BlazBlue en sont de bons exemples.</p>
+        </article>
 
-    <article>
-      <h3>Les setplay</h3>
-      <p>Ce personnage cherche avant tout la mise au sol. Pendant que l’adversaire est à terre, il installe un piège (projectile lent, objet, zone) qui couvre son attaque au relevé : c’est l’okizeme. Une erreur de défense mène souvent à une nouvelle mise au sol, donc au même piège.</p>
-      <p>En contrepartie, il peut être assez faible avant cette première ouverture, et demande précision et préparation. Venom dans Guilty Gear et Byakuya dans Under Night In-Birth en sont de bons exemples.</p>
-    </article>
+        <article>
+          <h3>Les setplay</h3>
+          <p>Ce personnage cherche avant tout la mise au sol. Pendant que l’adversaire est à terre, il installe un piège
+            (projectile lent, objet, zone) qui couvre son attaque au relevé : c’est l’okizeme. Une erreur de défense
+            mène souvent à une nouvelle mise au sol, donc au même piège.</p>
+          <p>En contrepartie, il peut être assez faible avant cette première ouverture, et demande précision et
+            préparation. Venom dans Guilty Gear et Byakuya dans Under Night In-Birth en sont de bons exemples.</p>
+        </article>
 
-    <article>
-      <h3>Les personnages à stance</h3>
-      <p>Il adopte une ou plusieurs postures, chacune donnant accès à ses propres coups. Depuis une posture, il peut frapper haut ou bas, choper, feinter ou annuler, ce qui oblige l’adversaire à deviner la suite.</p>
-      <p>En contrepartie, il faut connaître beaucoup de coups et choisir vite le bon. Certaines postures limitent les déplacements ou la garde, et un adversaire averti peut les interrompre. Leo Whitefang dans Guilty Gear et Lei Wulong dans Tekken en sont de bons exemples.</p>
-    </article>
+        <article>
+          <h3>Les personnages à stance</h3>
+          <p>Il adopte une ou plusieurs postures, chacune donnant accès à ses propres coups. Depuis une posture, il peut
+            frapper haut ou bas, choper, feinter ou annuler, ce qui oblige l’adversaire à deviner la suite.</p>
+          <p>En contrepartie, il faut connaître beaucoup de coups et choisir vite le bon. Certaines postures limitent
+            les déplacements ou la garde, et un adversaire averti peut les interrompre. Leo Whitefang dans Guilty Gear
+            et Lei Wulong dans Tekken en sont de bons exemples.</p>
+        </article>
 
-    <article>
-      <h3>Les unorthodox</h3>
-      <p>Ce personnage non conventionnel repose sur des mécaniques uniques : déplacements étranges, trajectoires surprenantes, objets aléatoires ou ressources à gérer. Sa grande force est de dérouter un adversaire qui ne sait pas à quoi s’attendre.</p>
-      <p>En contrepartie, il est souvent difficile à prendre en main, et perd une partie de son avantage face à quelqu’un qui le connaît bien. Faust dans Guilty Gear et Arakune dans BlazBlue en sont de bons exemples.</p>
-    </article>
-    </details>
-  </section>
+        <article>
+          <h3>Les unorthodox</h3>
+          <p>Ce personnage non conventionnel repose sur des mécaniques uniques : déplacements étranges, trajectoires
+            surprenantes, objets aléatoires ou ressources à gérer. Sa grande force est de dérouter un adversaire qui ne
+            sait pas à quoi s’attendre.</p>
+          <p>En contrepartie, il est souvent difficile à prendre en main, et perd une partie de son avantage face à
+            quelqu’un qui le connaît bien. Faust dans Guilty Gear et Arakune dans BlazBlue en sont de bons exemples.</p>
+        </article>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>Les bases du personnage</h2></summary>
-    <p>Dans ce guide, je prends pour exemple Ilsa de Granblue Fantasy Versus: Rising.</p>
-    <p>Avant d’apprendre un combo, il faut connaître les points forts et les points faibles de ton personnage. Tu peux te renseigner sur <a href="https://www.dustloop.com">Dustloop</a>, <a href="https://mizuumi.wiki/">Mizuumi</a> ou <a href="https://wiki.supercombo.gg/w/Main_Page">SuperCombo</a>. Lis les forces et faiblesses de ton personnage, puis exploite à fond ses forces. Voici ce que je remarque pour Ilsa.</p>
+    <section>
+      <details>
+        <summary>
+          <h2>Les bases du personnage</h2>
+        </summary>
+        <p>Dans ce guide, je prends pour exemple Ilsa de Granblue Fantasy Versus: Rising.</p>
+        <p>Avant d’apprendre un combo, il faut connaître les points forts et les points faibles de ton personnage. Tu
+          peux te renseigner sur <a href="https://www.dustloop.com">Dustloop</a>, <a
+            href="https://mizuumi.wiki/">Mizuumi</a> ou <a href="https://wiki.supercombo.gg/w/Main_Page">SuperCombo</a>.
+          Lis les forces et faiblesses de ton personnage, puis exploite à fond ses forces. Voici ce que je remarque pour
+          Ilsa.</p>
 
-    <h3>Ses forces</h3>
-    <ul class="forces">
-      <li>
-        <strong>Excellents coups normaux</strong>
-        <p>Ilsa dispose d’une multitude de coups normaux puissants, qui excellent en vitesse et en portée sans sacrifier les dégâts.</p>
-      </li>
-      <li>
-        <strong>Anti-airs fantastiques</strong>
-        <p>Son 2H convertit régulièrement en gros dégâts et en une très bonne avancée vers le coin, qu’il touche en counter hit ou non. Son 236M ne peut pas être bloqué en l’air et mène à des combos, même presque à l’autre bout de l’écran, s’il est chargé ou touche en counter hit.</p>
-      </li>
-      <li>
-        <strong>Polyvalence</strong>
-        <p>Ilsa possède presque tous les outils souhaitables : des coups spéciaux à avantage positif en garde, un bon projectile, une très bonne avancée vers le coin, etc.</p>
-      </li>
-      <li>
-        <strong>Okizeme fort et menaçant</strong>
-        <p>Le 22U, une « bombe » à retardement, peut transformer ses mix-ups en dégâts énormes. Même ses 22X sans jauge donnent un très bon oki, surtout dans le coin, car le drone reste à l’écran jusqu’à la fin de sa durée ou jusqu’à ce qu’il touche l’adversaire.</p>
-      </li>
-      <li>
-        <strong>Présence à distance maximale</strong>
-        <p>Ses outils pour zoner ou contrer le zoning font d’Ilsa une vraie menace à l’autre bout de l’écran. Dans beaucoup de matchups, elle peut accumuler d’importants <em>chip damage</em> contre des adversaires qui n’osent pas tenter d’éviter son 236L.</p>
-      </li>
-    </ul>
+        <h3>Ses forces</h3>
+        <ul class="forces">
+          <li>
+            <strong>Excellents coups normaux</strong>
+            <p>Ilsa dispose d’une multitude de coups normaux puissants, qui excellent en vitesse et en portée sans
+              sacrifier les dégâts.</p>
+          </li>
+          <li>
+            <strong>Anti-airs fantastiques</strong>
+            <p>Son 2H convertit régulièrement en gros dégâts et en une très bonne avancée vers le coin, qu’il touche en
+              counter hit ou non. Son 236M ne peut pas être bloqué en l’air et mène à des combos, même presque à l’autre
+              bout de l’écran, s’il est chargé ou touche en counter hit.</p>
+          </li>
+          <li>
+            <strong>Polyvalence</strong>
+            <p>Ilsa possède presque tous les outils souhaitables : des coups spéciaux à avantage positif en garde, un
+              bon projectile, une très bonne avancée vers le coin, etc.</p>
+          </li>
+          <li>
+            <strong>Okizeme fort et menaçant</strong>
+            <p>Le 22U, une « bombe » à retardement, peut transformer ses mix-ups en dégâts énormes. Même ses 22X sans
+              jauge donnent un très bon oki, surtout dans le coin, car le drone reste à l’écran jusqu’à la fin de sa
+              durée ou jusqu’à ce qu’il touche l’adversaire.</p>
+          </li>
+          <li>
+            <strong>Présence à distance maximale</strong>
+            <p>Ses outils pour zoner ou contrer le zoning font d’Ilsa une vraie menace à l’autre bout de l’écran. Dans
+              beaucoup de matchups, elle peut accumuler d’importants <em>chip damage</em> contre des adversaires qui
+              n’osent pas tenter d’éviter son 236L.</p>
+          </li>
+        </ul>
 
-    <h3>Ses faiblesses</h3>
-    <ul class="faiblesse">
-      <li>
-        <strong>Pas de reversal sans jauge</strong>
-        <p>Il lui manque un reversal invincible gratuit. Elle n’a que son Ultimate Evensong ou ses Skybound Arts pour sortir de force de la pression.</p>
-      </li>
-      <li>
-        <strong>Annulations en coups spéciaux</strong>
-        <p>Beaucoup de ses spéciaux laissent dans les blockstrings un trou que l’adversaire peut traverser avec une roulade pour la punir, sont peu menaçants, ou s’exposent facilement à un Brave Counter. Elle doit donc accepter de rendre la main ou tenter des devinettes risquées quand elle n’a plus l’avantage.</p>
-      </li>
-      <li>
-        <strong>Une polyvalence imparfaite</strong>
-        <p>Ses outils ont généralement une faiblesse que ceux des autres personnages n’ont pas.</p>
-      </li>
-      <li>
-        <strong>Gestion de ressource</strong>
-        <p>Sa jauge de balles (<em>Bullet Gauge</em>) n’est pas difficile à gérer, mais demande une attention constante. En neutral, il faut parfois sacrifier du zoning ou du terrain et, à l’okizeme, se contenter d’une simple attaque meaty pour pouvoir recharger.</p>
-      </li>
-    </ul>
+        <h3>Ses faiblesses</h3>
+        <ul class="faiblesse">
+          <li>
+            <strong>Pas de reversal sans jauge</strong>
+            <p>Il lui manque un reversal invincible gratuit. Elle n’a que son Ultimate Evensong ou ses Skybound Arts
+              pour sortir de force de la pression.</p>
+          </li>
+          <li>
+            <strong>Annulations en coups spéciaux</strong>
+            <p>Beaucoup de ses spéciaux laissent dans les blockstrings un trou que l’adversaire peut traverser avec une
+              roulade pour la punir, sont peu menaçants, ou s’exposent facilement à un Brave Counter. Elle doit donc
+              accepter de rendre la main ou tenter des devinettes risquées quand elle n’a plus l’avantage.</p>
+          </li>
+          <li>
+            <strong>Une polyvalence imparfaite</strong>
+            <p>Ses outils ont généralement une faiblesse que ceux des autres personnages n’ont pas.</p>
+          </li>
+          <li>
+            <strong>Gestion de ressource</strong>
+            <p>Sa jauge de balles (<em>Bullet Gauge</em>) n’est pas difficile à gérer, mais demande une attention
+              constante. En neutral, il faut parfois sacrifier du zoning ou du terrain et, à l’okizeme, se contenter
+              d’une simple attaque meaty pour pouvoir recharger.</p>
+          </li>
+        </ul>
 
-    <h3>Ce que je retiens</h3>
-    <ul>
-      <li><strong>Anti-air :</strong> son 2H est excellent et, pour commencer, plus simple à utiliser que le 236M.</li>
-      <li><strong>Pression dans la garde :</strong> elle a des coups spéciaux à avantage positif.</li>
-      <li><strong>Okizeme :</strong> excellent avec le 22U, ou même les 22X.</li>
-      <li><strong>Zoning :</strong> de bons <em>chip damage</em> avec le 236L, qui va jusqu’au bout de l’écran.</li>
-      <li><strong>Défense faible :</strong> il faut de la jauge pour sortir d’une pression au relevé.</li>
-      <li><strong>Blockstrings :</strong> certains sont risqués.</li>
-    </ul>
-    </details>
-  </section>
+        <h3>Ce que je retiens</h3>
+        <ul>
+          <li><strong>Anti-air :</strong> son 2H est excellent et, pour commencer, plus simple à utiliser que le 236M.
+          </li>
+          <li><strong>Pression dans la garde :</strong> elle a des coups spéciaux à avantage positif.</li>
+          <li><strong>Okizeme :</strong> excellent avec le 22U, ou même les 22X.</li>
+          <li><strong>Zoning :</strong> de bons <em>chip damage</em> avec le 236L, qui va jusqu’au bout de l’écran.</li>
+          <li><strong>Défense faible :</strong> il faut de la jauge pour sortir d’une pression au relevé.</li>
+          <li><strong>Blockstrings :</strong> certains sont risqués.</li>
+        </ul>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>L’ordre d’apprentissage d’un personnage</h2></summary>
+    <section>
+      <details>
+        <summary>
+          <h2>L’ordre d’apprentissage d’un personnage</h2>
+        </summary>
 
-    <h3>1. Le neutral</h3>
-    <p>Avec ces informations, je commence par chercher mes meilleurs coups en neutral : un start-up assez rapide, une portée assez grande et peu de danger si l’attaque est bloquée.</p>
-    <p>Le 2M d’Ilsa correspond parfaitement. Je vais donc en abuser pour garder mes distances. Il peut aussi être annulé en coup spécial, dont le 236L, qui crée naturellement un frame trap, avec un léger risque de punition si la distance est mal gérée.</p>
+        <h3>1. Le neutral</h3>
+        <p>Avec ces informations, je commence par chercher mes meilleurs coups en neutral : un start-up assez rapide,
+          une portée assez grande et peu de danger si l’attaque est bloquée.</p>
+        <p>Le 2M d’Ilsa correspond parfaitement. Je vais donc en abuser pour garder mes distances. Il peut aussi être
+          annulé en coup spécial, dont le 236L, qui crée naturellement un frame trap, avec un léger risque de punition
+          si la distance est mal gérée.</p>
 
-    <h3>2. L’anti-air</h3>
-    <p>Comme vu plus haut, mon 2H suffit amplement pour réagir aux attaques aériennes. Si tu as le temps, apprends un petit combo à partir de ton anti-air.</p>
+        <h3>2. L’anti-air</h3>
+        <p>Comme vu plus haut, mon 2H suffit amplement pour réagir aux attaques aériennes. Si tu as le temps, apprends
+          un petit combo à partir de ton anti-air.</p>
 
-    <h3>3. Le BnB</h3>
-    <p>Le BnB (<em>bread and butter</em>) est le combo de base d’un personnage : fiable, relativement simple et rentable. Il part en général d’un coup fréquent ou d’une punition, et se termine idéalement par une mise au sol ou une avancée vers le coin.</p>
-    <p>Maîtrises-en un ou deux avant de chercher plus long : mieux vaut un combo modeste réussi à chaque fois qu’un combo spectaculaire raté en match. Entraîne-toi des deux côtés de l’écran, puis en situation réelle.</p>
-    <p>Pour Ilsa, un simple <code>c.XXX &gt; 623H &gt; f.L &gt; 236H &gt; 22H</code> suffit.</p>
+        <h3>3. Le BnB</h3>
+        <p>Le BnB (<em>bread and butter</em>) est le combo de base d’un personnage : fiable, relativement simple et
+          rentable. Il part en général d’un coup fréquent ou d’une punition, et se termine idéalement par une mise au
+          sol ou une avancée vers le coin.</p>
+        <p>Maîtrises-en un ou deux avant de chercher plus long : mieux vaut un combo modeste réussi à chaque fois qu’un
+          combo spectaculaire raté en match. Entraîne-toi des deux côtés de l’écran, puis en situation réelle.</p>
+        <p>Pour Ilsa, un simple <code>c.XXX &gt; 623H &gt; f.L &gt; 236H &gt; 22H</code> suffit.</p>
 
-    <h3>4. La punition</h3>
-    <p>Punir, c’est frapper l’adversaire pendant qu’il ne peut pas se défendre, après un coup très désavantageux en garde ou un coup raté.</p>
-    <p>Sur un coup bloqué, le start-up de ta réponse doit être inférieur ou égal à son désavantage : s’il est à -7, un coup de 7 frames ou moins passe, à condition d’être à portée. Sur un coup raté (<em>whiff punish</em>), tu profites de sa récupération, souvent avec un coup plus long.</p>
-    <p>L’ouverture étant garantie, c’est le moment de sortir ton combo le plus rentable. Pour débuter, le BnB suffit.</p>
+        <h3>4. La punition</h3>
+        <p>Punir, c’est frapper l’adversaire pendant qu’il ne peut pas se défendre, après un coup très désavantageux en
+          garde ou un coup raté.</p>
+        <p>Sur un coup bloqué, le start-up de ta réponse doit être inférieur ou égal à son désavantage : s’il est à -7,
+          un coup de 7 frames ou moins passe, à condition d’être à portée. Sur un coup raté (<em>whiff punish</em>), tu
+          profites de sa récupération, souvent avec un coup plus long.</p>
+        <p>L’ouverture étant garantie, c’est le moment de sortir ton combo le plus rentable. Pour débuter, le BnB
+          suffit.</p>
 
-    <h3>5. La défense</h3>
-    <p>Repère ton coup le plus rapide, souvent un 2L ou un 5L, pour reprendre la main et punir. Cherche aussi un éventuel reversal invincible et son coût, un bon anti-air, et les options communes à tous comme la garde, la déchope ou la roulade.</p>
-    <p>Chez Ilsa, le seul reversal invincible coûte de la jauge : je m’en sers donc avec modération.</p>
+        <h3>5. La défense</h3>
+        <p>Repère ton coup le plus rapide, souvent un 2L ou un 5L, pour reprendre la main et punir. Cherche aussi un
+          éventuel reversal invincible et son coût, un bon anti-air, et les options communes à tous comme la garde, la
+          déchope ou la roulade.</p>
+        <p>Chez Ilsa, le seul reversal invincible coûte de la jauge : je m’en sers donc avec modération.</p>
 
-    <h3>6. Le blockstring</h3>
-    <p>Sans un minimum de blockstring, même très léger, tu risques de te faire punir souvent. L’idéal est un enchaînement avec au moins une attaque low, qui finit en positif ou au pire à -4.</p>
-    <p>Dans Granblue Fantasy Versus: Rising, le coup le plus rapide sort en 5 frames : au-delà de -4, tu risques d’être puni. Avec Ilsa, je termine par 214L~236L, qui me laisse à -4 : je suis safe, mais je n’ai plus l’avantage.</p>
+        <h3>6. Le blockstring</h3>
+        <p>Sans un minimum de blockstring, même très léger, tu risques de te faire punir souvent. L’idéal est un
+          enchaînement avec au moins une attaque low, qui finit en positif ou au pire à -4.</p>
+        <p>Dans Granblue Fantasy Versus: Rising, le coup le plus rapide sort en 5 frames : au-delà de -4, tu risques
+          d’être puni. Avec Ilsa, je termine par 214L~236L, qui me laisse à -4 : je suis safe, mais je n’ai plus
+          l’avantage.</p>
 
-    <h3>7. La pression et l’okizeme</h3>
-    <p>Une bonne pression s’adapte à l’adversaire. S’il appuie souvent, fais des frame traps ; s’il reste en garde, chope-le ; s’il tente des sorties risquées (un DP, par exemple), attends et punis.</p>
-    <p>L’okizeme prolonge la pression. Celui d’Ilsa avec 22X est puissant : je m’en sers pour avoir le temps de choisir mon ouverture. Le plus important, c’est de varier.</p>
-    </details>
-  </section>
+        <h3>7. La pression et l’okizeme</h3>
+        <p>Une bonne pression s’adapte à l’adversaire. S’il appuie souvent, fais des frame traps ; s’il reste en garde,
+          chope-le ; s’il tente des sorties risquées (un DP, par exemple), attends et punis.</p>
+        <p>L’okizeme prolonge la pression. Celui d’Ilsa avec 22X est puissant : je m’en sers pour avoir le temps de
+          choisir mon ouverture. Le plus important, c’est de varier.</p>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>Que faire en vrai match ?</h2></summary>
+    <section>
+      <details>
+        <summary>
+          <h2>Que faire en vrai match ?</h2>
+        </summary>
 
-    <h3>Travailler un outil à la fois</h3>
-    <p>La pression du match risque de te faire oublier certains outils appris en mode entraînement. C’est frustrant, mais tout à fait normal.</p>
-    <p>Au début, le plus important n’est pas de gagner à tout prix, mais de te concentrer sur un outil précis. Par exemple, essaie de punir les sauts avec ton anti-air, ou de placer ton BnB sans le drop. Petit à petit, ces gestes deviendront des automatismes.</p>
+        <h3>Travailler un outil à la fois</h3>
+        <p>La pression du match risque de te faire oublier certains outils appris en mode entraînement. C’est frustrant,
+          mais tout à fait normal.</p>
+        <p>Au début, le plus important n’est pas de gagner à tout prix, mais de te concentrer sur un outil précis. Par
+          exemple, essaie de punir les sauts avec ton anti-air, ou de placer ton BnB sans le drop. Petit à petit, ces
+          gestes deviendront des automatismes.</p>
 
-    <h3>Rester calme sous la pression</h3>
-    <p>Ne presse pas les boutons au hasard et attends une vraie ouverture. La garde basse est généralement la meilleure option par défaut, car elle bloque les attaques low et mid.</p>
-    <p>Au sol, les personnages ont souvent peu d’overheads, et ceux-ci sont plutôt lents. Quand l’adversaire saute, relève-toi pour bloquer son attaque, ou utilise ton anti-air. Pense enfin à déchoper : la garde ne bloque pas les chopes.</p>
-    </details>
-  </section>
+        <h3>Rester calme sous la pression</h3>
+        <p>Ne presse pas les boutons au hasard et attends une vraie ouverture. La garde basse est généralement la
+          meilleure option par défaut, car elle bloque les attaques low et mid.</p>
+        <p>Au sol, les personnages ont souvent peu d’overheads, et ceux-ci sont plutôt lents. Quand l’adversaire saute,
+          relève-toi pour bloquer son attaque, ou utilise ton anti-air. Pense enfin à déchoper : la garde ne bloque pas
+          les chopes.</p>
+      </details>
+    </section>
 
-  <section>
-    <details>
-    <summary><h2>Pour aller plus loin</h2></summary>
-    <p>Regarde des vidéos de tournois où ton personnage est joué. Observe quand et avec quels coups il reprend son tour après une pression, ses attaques les plus utilisées en neutral et ses mix-ups. C’est une vraie mine d’or.</p>
-    <p>Rejoins aussi des groupes Discord : tu y trouveras des replays et une documentation plus détaillée sur ton personnage.</p>
-    </details>
-  </section>
-</main>
+    <section>
+      <details>
+        <summary>
+          <h2>Pour aller plus loin</h2>
+        </summary>
+        <p>Regarde des vidéos de tournois où ton personnage est joué. Observe quand et avec quels coups il reprend son
+          tour après une pression, ses attaques les plus utilisées en neutral et ses mix-ups. C’est une vraie mine d’or.
+        </p>
+        <p>Rejoins aussi des groupes Discord : tu y trouveras des replays et une documentation plus détaillée sur ton
+          personnage.</p>
+      </details>
+    </section>
+  </main>
 
-    <footer class="pied">
-      <p>FG Wiki / Le wiki des jeux de combat</p>
-      <p>© 2026 FGWiki - Tous droits réservés</p>
-    </footer>
-  </body>
+  <footer class="pied">
+    <p>FG Wiki / Le wiki des jeux de combat</p>
+    <p>© 2026 FGWiki - Tous droits réservés</p>
+  </footer>
+</body>
+
 </html>

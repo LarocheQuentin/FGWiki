@@ -1067,6 +1067,64 @@ footer p
 .main_guide details[open] > summary { margin-bottom: 1.5rem; }
 .main_guide summary:hover h2 { color: var(--rouge-clair); }
 
+/*=============Événements=============*/
+.main-events {
+  width: 100%;
+  padding: 2rem var(--marge) 4rem;
+}
+
+.main-events h1 {
+  margin: 1rem 0;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.main-events h1::before {
+  content: "■  Le wiki de la fighting game community";
+  display: block;
+  margin-bottom: 1.25rem;
+  color: var(--rouge-clair);
+  font-size: 0.75rem;
+  letter-spacing: 0;
+}
+
+.main-events h1::after { content: "."; }
+.main-events > p { margin: 0 0 2rem; color: var(--gris); }
+
+.main-events section {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--bordure);
+  background: var(--panneau);
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.main-events h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--rouge-clair);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.main-events article {
+  border-top: 1px solid var(--bordure);
+  padding-top: 1rem;
+}
+
+.main-events h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.main-events article p { margin: 0; color: var(--gris); font-size: 0.85rem; }
 
 /*=============Mentions légales=============*/
 .main_mentions

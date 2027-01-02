@@ -34,8 +34,9 @@
       <details class="langues">
         <summary class="bouton">Languages</summary>
         <ul class="menu_langues">
-          <li><a href="a-propos.html" lang="en">English</a></li>
-          <li><a href="../../a-propos.html" lang="fr">French</a></li>
+          <li> <a href="index.html" lang="en"> English</a></li>
+
+          <li> <a href="../../a-propos.html" lang="fr"> French</a></li>
         </ul>
       </details>
     </nav>
@@ -51,111 +52,120 @@
       <a href="#Nous_contacter">Contact Us</a>
     </nav>
 
+  
     <section id="a_propos_principale">
       <h2>Who are we?</h2>
       <h3>Two students passionate about computer science</h3>
-      <p class="introduction">
-        Quentin and Tylian, the creators of this website, study computer science at Coda,
-        a school that recently opened in Avignon. Quentin introduced Tylian to fighting games,
-        particularly Street Fighter. As a newcomer to the genre, Tylian began learning the
-        technical terminology used in the fighting game community.
+      <p class="introduction">Quentin and Tylian, the creators of this website, study computer science at Coda, a school
+        that recently opened in Avignon. Quentin introduced Tylian to fighting games, especially Street Fighter.
+        New to the genre, Tylian then got to grips with the technical vocabulary of this world.
+
+        This experience gave rise to a shared goal: passing on the passion that drives them through a website where
+        everyone can discover fighting games and expand their knowledge.</p>
+      <section class="citation">
+        <p class="citation_Quentin">"Understanding the game is already starting to master it"</p>
+        <img class="photo_Tylian_et_Quentin" src="../../img/apropos.jpg" alt="Tylian and Quentin">
 
         This experience inspired them to share their passion by creating a website where
         everyone can discover fighting games and expand their knowledge.
       </p>
 
-      <section class="citation">
-        <p class="citation_Quentin">"Understanding the game is the first step toward mastering it."</p>
-        <img class="photo_Tylian_et_Quentin" src="../../img/apropos.jpg" alt="Tylian and Quentin">
+        <p class="citation_Tylian">"Every defeat is a step towards victory"</p>
 
-        <p class="citation_Tylian">"Every defeat is a step toward victory."</p>
       </section>
     </section>
 
-    <section class="cartes_createurs" aria-label="Presentation of the creators">
+   
+
+    <section class="cartes_createurs" aria-label="Meet the creators">
 
       <section id="a_propos_Quentin">
         <h2>Laroche Quentin</h2>
         <img class="photo_quentin" src="../../img/apropos_Quentin.JPG" alt="Quentin">
-        <p>
-          Quentin, 26 years old, lived in Japan for two years before joining Coda to explore
-          the different fields of computer science. During his first year, he participated
-          in several school open days. He plans to pursue a career in systems and networking
-          before specializing in cybersecurity. Passionate about fighting games, he takes
-          part in tournaments.
+        <p>Quentin, 26, lived in Japan for two years before joining Coda to
+          explore the different fields of computer science. During his first year,
+          he took part in several of the school's open days. He plans to
+          move into systems and networks, then specialize in cybersecurity.
+          A fighting game enthusiast, he competes in tournaments.
         </p>
+
       </section>
+
 
       <section id="a_propos_Tylian">
         <h2>Guillemot Tylian</h2>
-        <img class="photo_Tylian" src="../../img/apropos.jpg" alt="Tylian">
-        <p>
-          Tylian, 18 years old, graduated from Saint-Jacques-de-Compostelle High School in Dax.
-          Inspired by his father, he developed an interest in computer science and enrolled
-          at Coda in Avignon. Interested in systems and networking, he is considering
-          specializing in cybersecurity. Quentin introduced him to fighting games,
-          and he quickly became interested in their technical terminology.
+        <img class="photo_Tylian" src="../../img/apropos_Tylian.JPG" alt="Tylian">
+        <p>Tylian, 18, graduated from Saint-Jacques-de-Compostelle high school in Dax.
+          Inspired by his father, he turned to computer science and joined Coda
+          in Avignon. Drawn to systems and networks, he is considering moving on
+          to cybersecurity. He discovered fighting games thanks to Quentin and
+          quickly became interested in their technical vocabulary.
         </p>
+
+
       </section>
     </section>
 
     <section id="a_propos_PK" class="raisons">
-      <h2>Why Did We Create This Website?</h2>
+      <h2>Why did we create this website?</h2>
       <div class="cartes">
         <article>
-          <h3>Share and Bring Knowledge Together</h3>
-          <p>Make fighting game terminology and mechanics easier to understand.</p>
+          <h3>Gathering and sharing knowledge</h3>
+          <p>Making fighting game terms and mechanics easier to understand</p>
         </article>
 
         <article>
-          <h3>Help Beginners</h3>
-          <p>Support new players and help them improve.</p>
+          <h3>Helping beginners</h3>
+          <p>Supporting new players as they improve</p>
         </article>
 
         <article>
-          <h3>Support the Community</h3>
-          <p>Highlight fighting games and their events.</p>
+          <h3>Keeping the community alive</h3>
+          <p>Showcasing fighting games and their events</p>
         </article>
+
       </div>
     </section>
 
-    <section id="Nous_contacter" class="Formulaire">
-      <h2>How to Contact Us</h2>
 
-      <form action="mailto::quentin.laroche@coda-student.school" method="post" enctype="text/plain">
+    <section id="Nous_contacter" class="Formulaire">
+      <h2>How to contact us</h2>
+
+
+      <form action="mailto:quentin.laroche@coda-student.school" method="post" enctype="text/plain">
 
         <!-- <fieldset> groups related fields; <legend> names the group -->
         <fieldset>
-          <legend>Your Contact Details</legend>
+          <legend>Your details</legend>
 
           <p>
-            <!-- The label's "for" attribute matches the field's "id" -->
-            <label for="nom">Full Name</label>
+            <!-- The label's "for" matches the field's "id" -->
+            <label for="nom">Full name</label>
             <input type="text" id="nom" name="nom" required>
           </p>
 
           <p>
-            <label for="email">Email Address</label>
+            <label for="email">Email address</label>
             <input type="email" id="email" name="email" placeholder="firstname.lastname@example.com" required>
           </p>
 
           <p>
-            <label for="entreprise">Company (Optional)</label>
+            <label for="entreprise">Company (optional)</label>
             <input type="text" id="entreprise" name="entreprise">
           </p>
         </fieldset>
 
         <fieldset>
-          <legend>Your Message</legend>
+          <legend>Your message</legend>
 
           <p>
-            <label for="motif">Reason for Contact</label>
+            <label for="motif">Subject</label>
             <select id="motif" name="motif" required>
-              <option value="">-- Choose a reason --</option>
-              <option value="stage">Gaming Internship Opportunity</option>
+              <option value="">-- Choose a subject --</option>
+              <option value="stage">Gaming internship offer</option>
               <option value="Tournois">Tournaments</option>
-              <option value="Questions">Question About a Project</option>
-              <option value="Collaboration">Collaboration Request</option>
+              <option value="Questions">Question about a project</option>
+              <option value="Collaboration">Collaboration request</option>
               <option value="autre">Other</option>
             </select>
           </p>
@@ -169,7 +179,7 @@
         <p>
           <input type="checkbox" id="consentement" name="consentement" required>
           <label for="consentement">
-            I agree that my information may be used to contact me.
+            I agree that my information may be used to contact me back.
           </label>
         </p>
 
@@ -186,10 +196,10 @@
     </section>
 
   </main>
-    <footer class="pied">
-      <p>FG Wiki / The Fighting Game Wiki</p>
-      <p>© 2026 FGWiki - All Rights Reserved</p>
-    </footer>
+  <footer class="pied">
+    <p>FG Wiki / The fighting game wiki</p>
+    <p>© 2026 FGWiki - All rights reserved</p>
+  </footer>
 </body>
 
 </html>

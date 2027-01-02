@@ -188,7 +188,7 @@ img
 
 .titre_article
 {
-  color: #BB2D0C;
+  color: #f0616b;
   margin: 0 0 25px 0;
   border-bottom: 1px solid #501a21;
   padding-bottom: 20px;
@@ -390,7 +390,7 @@ footer p
 }
 
 .main-glossaire h1::before {
-  content: "■  Le wiki de la fighting game community";
+  content: "■  Le wiki des Fighting Games";
   display: block;
   margin-bottom: 1.25rem;
   color: var(--rouge-clair);
@@ -876,7 +876,7 @@ footer p
 }
 
 .main-frames h1::before {
-  content: "■  Le wiki de la fighting game community";
+  content: "■  Le wiki des Fighting Games";
   display: block;
   margin-bottom: 1.25rem;
   color: var(--rouge-clair);
@@ -950,7 +950,7 @@ footer p
 }
 
 .main_guide h1::before {
-  content: "■  Le wiki de la fighting game community";
+  content: "■  Le wiki des Fighting Games";
   display: block;
   margin-bottom: 1.25rem;
   color: var(--rouge-clair);
@@ -1077,7 +1077,7 @@ footer p
 }
 
 .main-events h1::before {
-  content: "■  Le wiki de la fighting game community";
+  content: "■  Le wiki des Fighting Games";
   display: block;
   margin-bottom: 1.25rem;
   color: var(--rouge-clair);
